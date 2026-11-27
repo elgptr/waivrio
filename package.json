@@ -1,0 +1,29 @@
+{
+  "name": "waivrio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Waivrio — Global Master's & Free Waiver Education Consultant with 100% offline PDF CV matching (EN/ID).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "sync:data": "node scripts/sync-data.mjs",
+    "verify:links": "node scripts/verify-links.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "pdfjs-dist": "^5.2.133",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.1.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
