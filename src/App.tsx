@@ -2,6 +2,7 @@ import { useDeferredValue, useEffect, useMemo, useState } from 'react';
 import {
   ArrowDownAZ,
   ArrowUpAZ,
+  BadgeCheck,
   Download,
   RotateCcw,
   Search,
@@ -12,6 +13,7 @@ import type {
   ApplicationFeeType,
   CvProfile,
   FundingType,
+  InterestProfile,
   Lang,
   ProgramItem,
   ProgramsPayload,
@@ -26,7 +28,7 @@ import { getSkillLabel, REGION_LABELS, SKILL_TAXONOMY } from './lib/taxonomy';
 import { Header, type ActiveTab } from './components/Header';
 import { CvMatcherCard } from './components/CvMatcherCard';
 import { FilterSidebar } from './components/FilterSidebar';
-import { KpiStrip } from './components/KpiStrip';
+import { KpiStrip, type KpiMatchMode } from './components/KpiStrip';
 import { ProgramList, type EnrichedProgram } from './components/ProgramList';
 import { DetailModal } from './components/DetailModal';
 import { WorldUniversitiesTab } from './components/WorldUniversitiesTab';
@@ -34,6 +36,7 @@ import { WorldUniversitiesTab } from './components/WorldUniversitiesTab';
 const LS_LANG = 'waivrio_lang';
 const LS_THEME = 'waivrio_theme';
 const LS_SAVED = 'waivrio_saved';
+const LS_INTEREST = 'waivrio_interest';
 
 function matchesProgramFilters(
   p: ProgramItem,
@@ -76,7 +79,7 @@ function matchesProgramFilters(
 export default function App() {
   const [lang, setLang] = useState<Lang>(() => {
     const stored = localStorage.getItem(LS_LANG) ?? localStorage.getItem('waiverpath_lang');
-    return stored === 'en' ? 'en' : 'id';
+    return stored === 'id' ? 'id' : 'en';
   });
 
   const [isDark, setIsDark] = useState<boolean>(
@@ -101,6 +104,25 @@ export default function App() {
 
   // Filters & CV State
   const [cvProfile, setCvProfile] = useState<CvProfile | null>(null);
+  const [interestProfile, setInterestProfile] = useState<InterestProfile>(() => {
+    try {
+      const raw = localStorage.getItem(LS_INTEREST);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        return {
+          domains: Array.isArray(parsed.domains) ? parsed.domains : [],
+          keywords: Array.isArray(parsed.keywords) ? parsed.keywords : [],
+          orientation:
+            parsed.orientation === 'cv_first' || parsed.orientation === 'pivot'
+              ? parsed.orientation
+              : 'balanced'
+        };
+      }
+    } catch {
+      // ignore malformed storage
+    }
+    return { domains: [], keywords: [], orientation: 'balanced' };
+  });
   const [search, setSearch] = useState('');
   const deferredSearch = useDeferredValue(search);
 
@@ -129,6 +151,10 @@ export default function App() {
   useEffect(() => {
     localStorage.setItem(LS_SAVED, JSON.stringify(Array.from(savedIds)));
   }, [savedIds]);
+
+  useEffect(() => {
+    localStorage.setItem(LS_INTEREST, JSON.stringify(interestProfile));
+  }, [interestProfile]);
 
   useEffect(() => {
     fetch('./data/programs.json')
@@ -257,7 +283,7 @@ export default function App() {
     const enriched: EnrichedProgram[] = [];
     for (const p of allPrograms) {
       if (!matchesProgramFilters(p, filterOpts)) continue;
-      const match = computeProgramMatch(p, selectedSkills, cvProfile);
+      const match = computeProgramMatch(p, selectedSkills, cvProfile, interestProfile);
       enriched.push({ ...p, match });
     }
 
@@ -285,6 +311,9 @@ export default function App() {
         case 'recommended':
         default: {
           if (a.match.score !== b.match.score) return (a.match.score - b.match.score) * dir;
+          const freeAppA = a.applicationFeeType === 'free' ? 1 : 0;
+          const freeAppB = b.applicationFeeType === 'free' ? 1 : 0;
+          if (freeAppA !== freeAppB) return (freeAppA - freeAppB) * dir;
           if (a.isFreeWaiver !== b.isFreeWaiver) return (a.isFreeWaiver ? 1 : -1) * dir;
           const rankA = a.qsRank ?? 9999;
           const rankB = b.qsRank ?? 9999;
@@ -294,13 +323,16 @@ export default function App() {
     });
 
     return enriched;
-  }, [allPrograms, filterOpts, selectedSkills, cvProfile, sortBy, sortDir, lang]);
+  }, [allPrograms, filterOpts, selectedSkills, cvProfile, interestProfile, sortBy, sortDir, lang]);
 
   const savedPrograms: EnrichedProgram[] = useMemo(() => {
     return allPrograms
       .filter((p) => savedIds.has(p.id))
-      .map((p) => ({ ...p, match: computeProgramMatch(p, selectedSkills, cvProfile) }));
-  }, [allPrograms, savedIds, selectedSkills, cvProfile]);
+      .map((p) => ({
+        ...p,
+        match: computeProgramMatch(p, selectedSkills, cvProfile, interestProfile)
+      }));
+  }, [allPrograms, savedIds, selectedSkills, cvProfile, interestProfile]);
 
   const kpiStats = useMemo(() => {
     const freeWaiverCount = filteredAndSorted.filter((p) => p.isFreeWaiver).length;
@@ -410,7 +442,18 @@ export default function App() {
   }
 
   const copy = t(lang);
-  const matchMode = cvProfile ? 'cv' : selectedSkills.size > 0 ? 'skills' : 'default';
+  const hasInterestInput =
+    interestProfile.domains.length > 0 || interestProfile.keywords.length > 0;
+  const matchMode: KpiMatchMode =
+    cvProfile && hasInterestInput
+      ? 'cv_interest'
+      : cvProfile
+      ? 'cv'
+      : hasInterestInput
+      ? 'interest'
+      : selectedSkills.size > 0
+      ? 'skills'
+      : 'default';
 
   const appFeeChipLabel = (a: ApplicationFeeType) => {
     switch (a) {
@@ -460,6 +503,8 @@ export default function App() {
               cvProfile={cvProfile}
               onProfileReady={handleCvReady}
               onApplyIelts={(val) => setMaxIelts(val)}
+              interestProfile={interestProfile}
+              onInterestChange={setInterestProfile}
             />
 
             <div className="flex flex-col lg:flex-row items-start gap-4">
@@ -527,6 +572,29 @@ export default function App() {
                     </div>
 
                     <div className="flex flex-wrap items-center gap-2 shrink-0">
+                      <button
+                        type="button"
+                        aria-pressed={selectedAppFees.size === 1 && selectedAppFees.has('free')}
+                        onClick={handleToggleFreeAppFeeQuick}
+                        title={copy.quickFreeLoaTooltip}
+                        className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border transition cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] ${
+                          selectedAppFees.size === 1 && selectedAppFees.has('free')
+                            ? 'badge-success border-[var(--success)]'
+                            : 'border-[var(--border)] bg-[var(--surface)] text-[var(--fg)] hover:border-[var(--success)]'
+                        }`}
+                      >
+                        <BadgeCheck
+                          className={`w-3.5 h-3.5 ${
+                            selectedAppFees.size === 1 && selectedAppFees.has('free')
+                              ? 'text-[var(--success)]'
+                              : 'text-[var(--primary)]'
+                          }`}
+                          aria-hidden="true"
+                        />
+                        <span>{copy.quickFreeLoaBtn}</span>
+                        <span className="opacity-80 tabular-nums">({appFeeCounts.free})</span>
+                      </button>
+
                       <button
                         type="button"
                         onClick={() => setMobileFilterOpen(true)}

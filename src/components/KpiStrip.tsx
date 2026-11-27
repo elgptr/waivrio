@@ -2,13 +2,15 @@ import { Award, BookOpenCheck, Globe, Sparkles } from 'lucide-react';
 import type { Lang } from '../types';
 import { t } from '../lib/i18n';
 
+export type KpiMatchMode = 'cv_interest' | 'cv' | 'interest' | 'skills' | 'default';
+
 interface KpiStripProps {
   lang: Lang;
   totalMatching: number;
   freeWaiverCount: number;
   countriesCount: number;
   topMatch: number;
-  matchMode: 'cv' | 'skills' | 'default';
+  matchMode: KpiMatchMode;
 }
 
 export function KpiStrip({
@@ -22,8 +24,12 @@ export function KpiStrip({
   const copy = t(lang);
 
   const matchSub =
-    matchMode === 'cv'
+    matchMode === 'cv_interest'
+      ? copy.kpiTopMatchBoth
+      : matchMode === 'cv'
       ? copy.kpiTopMatchCv
+      : matchMode === 'interest'
+      ? copy.kpiTopMatchInterest
       : matchMode === 'skills'
       ? copy.kpiTopMatchSkills
       : copy.kpiTopMatchDefault;
@@ -81,8 +87,13 @@ export function KpiStrip({
             {copy.kpiTopMatch} <span className="opacity-75">({matchSub})</span>
           </div>
           <div className="text-lg font-bold text-[var(--fg)] tabular-nums leading-tight">
-            {topMatch}%
+            {matchMode === 'default' ? '—' : `${topMatch}%`}
           </div>
+          {matchMode === 'default' && (
+            <div className="text-[10px] text-[var(--fg-muted)] truncate">
+              {copy.kpiPromptMatch}
+            </div>
+          )}
         </div>
       </div>
     </section>

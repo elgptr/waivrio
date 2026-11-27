@@ -38,7 +38,7 @@ export function exportProgramsToCsv(
   for (const r of rows) {
     lines.push(
       [
-        `${r.match.score}%`,
+        r.match.isPersonalized ? `${r.match.score}%` : '—',
         r.isFreeWaiver ? 'Free Waiver / Tuition-Free' : 'Partial / Paid',
         lang === 'id' ? r.country : r.countryEn,
         r.city,

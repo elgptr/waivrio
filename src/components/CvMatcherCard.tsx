@@ -4,30 +4,36 @@ import {
   ChevronDown,
   ChevronUp,
   ClipboardPaste,
+  Compass,
   FileText,
+  RotateCcw,
   ShieldCheck,
   Sparkles,
   Trash2,
   Upload,
   Zap
 } from 'lucide-react';
-import type { CvProfile, Lang } from '../types';
+import type { CvProfile, InterestProfile, Lang, MatchOrientation } from '../types';
 import { analyzeCvText, parseCvFileOffline, SAMPLE_CV_TEXT } from '../lib/cvParser';
 import { t } from '../lib/i18n';
-import { getSkillLabel } from '../lib/taxonomy';
+import { getSkillLabel, SKILL_TAXONOMY } from '../lib/taxonomy';
 
 interface CvMatcherCardProps {
   lang: Lang;
   cvProfile: CvProfile | null;
   onProfileReady: (profile: CvProfile | null) => void;
   onApplyIelts: (ieltsVal: string) => void;
+  interestProfile: InterestProfile;
+  onInterestChange: (next: InterestProfile) => void;
 }
 
 export function CvMatcherCard({
   lang,
   cvProfile,
   onProfileReady,
-  onApplyIelts
+  onApplyIelts,
+  interestProfile,
+  onInterestChange
 }: CvMatcherCardProps) {
   const copy = t(lang);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
@@ -38,6 +44,8 @@ export function CvMatcherCard({
   const [showPasteBox, setShowPasteBox] = useState(false);
   const [pastedText, setPastedText] = useState('');
   const [isExpanded, setIsExpanded] = useState(false);
+  const [showInterestDomains, setShowInterestDomains] = useState(false);
+  const [keywordInput, setKeywordInput] = useState(() => interestProfile.keywords.join(', '));
 
   async function handleFile(file: File | undefined) {
     if (!file) return;
@@ -84,6 +92,32 @@ export function CvMatcherCard({
     setIsExpanded(false);
   }
 
+  function handleKeywordsChange(raw: string) {
+    setKeywordInput(raw);
+    const parsed = raw
+      .split(/[,;\n]+/)
+      .map((s) => s.trim())
+      .filter(Boolean);
+    onInterestChange({ ...interestProfile, keywords: parsed });
+  }
+
+  function handleToggleInterestDomain(domainId: string) {
+    const exists = interestProfile.domains.includes(domainId);
+    const domains = exists
+      ? interestProfile.domains.filter((d) => d !== domainId)
+      : [...interestProfile.domains, domainId];
+    onInterestChange({ ...interestProfile, domains });
+  }
+
+  function handleOrientationChange(orientation: MatchOrientation) {
+    onInterestChange({ ...interestProfile, orientation });
+  }
+
+  function handleClearInterests() {
+    setKeywordInput('');
+    onInterestChange({ domains: [], keywords: [], orientation: 'balanced' });
+  }
+
   const ieltsQuickValue =
     cvProfile?.estimatedIelts !== null && cvProfile?.estimatedIelts !== undefined
       ? cvProfile.estimatedIelts >= 7.0
@@ -92,6 +126,120 @@ export function CvMatcherCard({
         ? '6.5'
         : '6.0'
       : null;
+
+  const hasInterests =
+    interestProfile.domains.length > 0 || interestProfile.keywords.length > 0;
+
+  const orientationOptions: Array<{ id: MatchOrientation; label: string }> = [
+    { id: 'balanced', label: copy.orientationBalanced },
+    { id: 'cv_first', label: copy.orientationCvFirst },
+    { id: 'pivot', label: copy.orientationPivot }
+  ];
+
+  const interestControls = (
+    <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-subtle)] p-3 space-y-2.5">
+      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-2">
+        <div className="flex items-center gap-2 min-w-0">
+          <Compass className="w-4 h-4 text-[var(--primary)] shrink-0" aria-hidden="true" />
+          <div className="min-w-0">
+            <span className="text-xs font-bold text-[var(--fg)]">{copy.interestTitle}</span>
+            <span className="hidden sm:inline text-xs text-[var(--fg-muted)] ml-2">
+              {copy.interestSubtitle}
+            </span>
+          </div>
+        </div>
+
+        <div className="flex flex-wrap items-center gap-1.5 shrink-0">
+          <span className="text-[11px] font-semibold text-[var(--fg-muted)]">
+            {copy.orientationLabel}
+          </span>
+          <div className="inline-flex p-0.5 rounded-lg bg-[var(--surface)] border border-[var(--border)]">
+            {orientationOptions.map((opt) => {
+              const active = interestProfile.orientation === opt.id;
+              return (
+                <button
+                  key={opt.id}
+                  type="button"
+                  onClick={() => handleOrientationChange(opt.id)}
+                  className={`px-2 py-1 rounded-md text-[11px] font-semibold transition cursor-pointer ${
+                    active
+                      ? 'bg-[var(--primary)] text-[var(--primary-fg)]'
+                      : 'text-[var(--fg-muted)] hover:text-[var(--fg)]'
+                  }`}
+                >
+                  {opt.label}
+                </button>
+              );
+            })}
+          </div>
+          {hasInterests && (
+            <button
+              type="button"
+              onClick={handleClearInterests}
+              className="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-[11px] font-semibold text-[var(--fg-muted)] hover:text-[var(--danger)] cursor-pointer"
+              title={copy.interestClear}
+            >
+              <RotateCcw className="w-3 h-3" aria-hidden="true" />
+              <span>{copy.interestClear}</span>
+            </button>
+          )}
+        </div>
+      </div>
+
+      <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+        <input
+          type="text"
+          value={keywordInput}
+          onChange={(e) => handleKeywordsChange(e.target.value)}
+          aria-label={copy.interestKeywordsLabel}
+          placeholder={copy.interestKeywordsPlaceholder}
+          className="flex-1 min-w-0 px-3 py-1.5 text-xs rounded-lg border border-[var(--border)] bg-[var(--surface)] text-[var(--fg)] placeholder:text-[var(--placeholder)] focus:outline-none focus:ring-2 focus:ring-[var(--ring)]"
+        />
+
+        <button
+          type="button"
+          onClick={() => setShowInterestDomains((v) => !v)}
+          className={`inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold border transition cursor-pointer shrink-0 ${
+            showInterestDomains || interestProfile.domains.length > 0
+              ? 'border-[var(--primary)] bg-[var(--bg-hero)] text-[var(--primary)]'
+              : 'border-[var(--border)] bg-[var(--surface)] text-[var(--fg)] hover:border-[var(--primary)]'
+          }`}
+        >
+          <span>
+            {copy.interestDomainsToggle}
+            {interestProfile.domains.length > 0 ? ` (${interestProfile.domains.length})` : ''}
+          </span>
+          {showInterestDomains ? (
+            <ChevronUp className="w-3.5 h-3.5" aria-hidden="true" />
+          ) : (
+            <ChevronDown className="w-3.5 h-3.5" aria-hidden="true" />
+          )}
+        </button>
+      </div>
+
+      {showInterestDomains && (
+        <div className="flex flex-wrap gap-1.5 pt-1">
+          {SKILL_TAXONOMY.map((s) => {
+            const active = interestProfile.domains.includes(s.id);
+            return (
+              <button
+                key={s.id}
+                type="button"
+                onClick={() => handleToggleInterestDomain(s.id)}
+                className={`px-2.5 py-1 rounded-full text-[11px] font-semibold border transition cursor-pointer ${
+                  active
+                    ? 'bg-[var(--primary)] text-[var(--primary-fg)] border-[var(--primary)]'
+                    : 'bg-[var(--surface)] text-[var(--fg)] border-[var(--border)] hover:border-[var(--primary)]'
+                }`}
+              >
+                {getSkillLabel(s.id, lang)}
+              </button>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
 
   return (
     <section
@@ -137,6 +285,12 @@ export function CvMatcherCard({
                     <ShieldCheck className="w-3 h-3" aria-hidden="true" />
                     Zero Upload
                   </span>
+                  {hasInterests && !isInputOpen && (
+                    <span className="badge-primary px-2 py-0.5 rounded-full text-[11px] font-semibold">
+                      {interestProfile.domains.length + interestProfile.keywords.length}{' '}
+                      {lang === 'id' ? 'Minat Aktif' : 'Active Interests'}
+                    </span>
+                  )}
                 </div>
                 <p className="text-xs text-[var(--fg-muted)] truncate">{copy.cvSubtitle}</p>
               </div>
@@ -188,7 +342,7 @@ export function CvMatcherCard({
             </div>
           </div>
 
-          {/* Collapsible Dropzone Input Box */}
+          {/* Collapsible Dropzone + Interest Input Box */}
           {(isInputOpen || isDragging) && (
             <div className="space-y-2.5">
               <div
@@ -238,6 +392,8 @@ export function CvMatcherCard({
                   </div>
                 </div>
               )}
+
+              {interestControls}
             </div>
           )}
         </>
@@ -330,6 +486,9 @@ export function CvMatcherCard({
               </button>
             </div>
           </div>
+
+          {/* Interest & Orientation always accessible below active CV */}
+          {interestControls}
 
           {/* Expandable Detailed Breakdown */}
           {isExpanded && (

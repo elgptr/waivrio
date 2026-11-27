@@ -40,7 +40,10 @@ export function DetailModal({
   const waiverDesc = lang === 'id' ? item.waiverNote : item.waiverNoteEn;
   const englishDesc = lang === 'id' ? item.englishNote : item.englishNoteEn;
   const academicDesc = lang === 'id' ? item.academicReq : item.academicReqEn;
-  const matchedSet = new Set(item.match.matchedSkills);
+  const matchedSet = new Set([
+    ...item.match.matchedSkills,
+    ...item.match.matchedInterestDomains
+  ]);
   const domain = getDisplayDomain(item.url);
   const fallbackUrl = buildFallbackSearchUrl(item);
 
@@ -75,9 +78,11 @@ export function DetailModal({
         <div className="sticky top-0 bg-[var(--surface)] border-b border-[var(--border-subtle)] px-5 py-4 flex items-start justify-between gap-4">
           <div className="space-y-1.5 min-w-0">
             <div className="flex flex-wrap items-center gap-1.5">
-              <span className="badge-primary px-2.5 py-0.5 rounded-full text-xs font-bold tabular-nums">
-                {item.match.score}% Match
-              </span>
+              {item.match.isPersonalized && (
+                <span className="badge-primary px-2.5 py-0.5 rounded-full text-xs font-bold tabular-nums">
+                  {item.match.score}% Match
+                </span>
+              )}
               <span className={`${fundingBadgeClass} px-2.5 py-0.5 rounded-md text-xs font-semibold`}>
                 {fundingBadgeLabel}
               </span>
@@ -113,26 +118,94 @@ export function DetailModal({
 
         {/* Body */}
         <div className="p-5 space-y-4 text-xs sm:text-sm">
-          {cvProfile && (
-            <div className="rounded-xl border border-[var(--primary)]/30 bg-[var(--bg-hero)] p-3.5 space-y-1.5">
-              <div className="flex items-center gap-1.5 text-xs font-bold text-[var(--primary)]">
-                <Sparkles className="w-4 h-4" aria-hidden="true" />
-                <span>{copy.modalCvMatchTitle}</span>
+          {item.match.isPersonalized && (
+            <div className="rounded-xl border border-[var(--primary)]/30 bg-[var(--bg-hero)] p-3.5 space-y-2.5">
+              <div className="flex items-center justify-between gap-2">
+                <div className="flex items-center gap-1.5 text-xs font-bold text-[var(--primary)]">
+                  <Sparkles className="w-4 h-4" aria-hidden="true" />
+                  <span>{copy.matchBreakdownTitle}</span>
+                </div>
+                <span className="badge-primary px-2 py-0.5 rounded-full text-xs font-bold tabular-nums">
+                  {item.match.score}%
+                </span>
               </div>
-              <div className="text-xs text-[var(--fg)] flex flex-wrap gap-1.5">
-                {item.match.matchedCvKeywords.length > 0 ? (
-                  item.match.matchedCvKeywords.map((kw) => (
-                    <span key={kw} className="badge-primary px-2 py-0.5 rounded font-semibold">
-                      {kw}
-                    </span>
-                  ))
-                ) : (
-                  <span>
-                    {item.match.matchedSkills.map((s) => getSkillLabel(s, lang)).join(', ') ||
-                      item.skills.map((s) => getSkillLabel(s, lang)).join(', ')}
-                  </span>
+
+              <div className="space-y-2 text-xs">
+                {item.match.breakdown.abilityScore !== null && (
+                  <div className="space-y-1">
+                    <div className="flex items-center justify-between">
+                      <span className="font-semibold text-[var(--fg)]">
+                        {copy.matchAbilityLabel}
+                      </span>
+                      <span className="text-[var(--fg-muted)] tabular-nums">
+                        <strong>{item.match.breakdown.abilityScore}%</strong> ({copy.matchWeightLabel}{' '}
+                        {item.match.breakdown.weights.ability}%)
+                      </span>
+                    </div>
+                    <div className="h-1.5 rounded-full bg-[var(--surface)] overflow-hidden">
+                      <div
+                        className="h-full rounded-full bg-[var(--primary)]"
+                        style={{ width: `${item.match.breakdown.abilityScore}%` }}
+                      />
+                    </div>
+                  </div>
+                )}
+
+                {item.match.breakdown.interestScore !== null && (
+                  <div className="space-y-1">
+                    <div className="flex items-center justify-between">
+                      <span className="font-semibold text-[var(--fg)]">
+                        {copy.matchInterestLabel}
+                      </span>
+                      <span className="text-[var(--fg-muted)] tabular-nums">
+                        <strong>{item.match.breakdown.interestScore}%</strong> ({copy.matchWeightLabel}{' '}
+                        {item.match.breakdown.weights.interest}%)
+                      </span>
+                    </div>
+                    <div className="h-1.5 rounded-full bg-[var(--surface)] overflow-hidden">
+                      <div
+                        className="h-full rounded-full bg-[var(--success)]"
+                        style={{ width: `${item.match.breakdown.interestScore}%` }}
+                      />
+                    </div>
+                  </div>
+                )}
+
+                {item.match.breakdown.eligibilityScore !== null && (
+                  <div className="space-y-1">
+                    <div className="flex items-center justify-between">
+                      <span className="font-semibold text-[var(--fg)]">
+                        {copy.matchEligibilityLabel}
+                      </span>
+                      <span className="text-[var(--fg-muted)] tabular-nums">
+                        <strong>{item.match.breakdown.eligibilityScore}%</strong> ({copy.matchWeightLabel}{' '}
+                        {item.match.breakdown.weights.eligibility}%)
+                      </span>
+                    </div>
+                    <div className="h-1.5 rounded-full bg-[var(--surface)] overflow-hidden">
+                      <div
+                        className="h-full rounded-full bg-[var(--accent)]"
+                        style={{ width: `${item.match.breakdown.eligibilityScore}%` }}
+                      />
+                    </div>
+                  </div>
                 )}
               </div>
+
+              {(cvProfile || item.match.matchedInterestKeywords.length > 0) && (
+                <div className="pt-1 flex flex-wrap gap-1.5 text-xs">
+                  {item.match.matchedCvKeywords.map((kw) => (
+                    <span key={`cv-${kw}`} className="badge-primary px-2 py-0.5 rounded font-semibold">
+                      CV: {kw}
+                    </span>
+                  ))}
+                  {item.match.matchedInterestKeywords.map((kw) => (
+                    <span key={`int-${kw}`} className="badge-success px-2 py-0.5 rounded font-semibold">
+                      {lang === 'id' ? 'Minat' : 'Interest'}: {kw}
+                    </span>
+                  ))}
+                </div>
+              )}
             </div>
           )}
 

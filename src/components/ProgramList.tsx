@@ -130,7 +130,25 @@ export function ProgramList({
               : p.match.score >= 70
               ? 'badge-primary'
               : 'badge-muted';
-          const matchedSet = new Set(p.match.matchedSkills);
+          const matchedSet = new Set([
+            ...p.match.matchedSkills,
+            ...p.match.matchedInterestDomains
+          ]);
+          const breakdownTooltip = p.match.isPersonalized
+            ? [
+                p.match.breakdown.abilityScore !== null
+                  ? `CV/Skill: ${p.match.breakdown.abilityScore}% (${p.match.breakdown.weights.ability}%)`
+                  : null,
+                p.match.breakdown.interestScore !== null
+                  ? `${lang === 'id' ? 'Minat' : 'Interest'}: ${p.match.breakdown.interestScore}% (${p.match.breakdown.weights.interest}%)`
+                  : null,
+                p.match.breakdown.eligibilityScore !== null
+                  ? `${lang === 'id' ? 'Syarat' : 'Eligibility'}: ${p.match.breakdown.eligibilityScore}% (${p.match.breakdown.weights.eligibility}%)`
+                  : null
+              ]
+                .filter(Boolean)
+                .join(' · ')
+            : undefined;
           const countryName = lang === 'id' ? p.country : p.countryEn;
           const regionName = REGION_LABELS[p.region]?.[lang] || p.region;
           const domain = getDisplayDomain(p.url);
@@ -148,11 +166,14 @@ export function ProgramList({
                 <div className="min-w-0 flex-1 space-y-2">
                   {/* Top Badges */}
                   <div className="flex flex-wrap items-center gap-1.5">
-                    <span
-                      className={`${scoreClass} px-2.5 py-0.5 rounded-full text-xs font-bold tabular-nums`}
-                    >
-                      {p.match.score}% Match
-                    </span>
+                    {p.match.isPersonalized && (
+                      <span
+                        title={breakdownTooltip}
+                        className={`${scoreClass} px-2.5 py-0.5 rounded-full text-xs font-bold tabular-nums`}
+                      >
+                        {p.match.score}% Match
+                      </span>
+                    )}
                     {renderWaiverBadge(p)}
                     {p.applicationFeeType === 'free' && (
                       <span className="badge-success px-2 py-0.5 rounded-md text-[11px] font-semibold">

@@ -2,6 +2,25 @@ export type FundingType = 'free_tuition' | 'full_waiver' | 'partial_waiver' | 'p
 
 export type ApplicationFeeType = 'free' | 'waivable' | 'paid' | 'varies';
 
+export type MatchOrientation = 'balanced' | 'cv_first' | 'pivot';
+
+export interface InterestProfile {
+  domains: string[];
+  keywords: string[];
+  orientation: MatchOrientation;
+}
+
+export interface MatchBreakdown {
+  abilityScore: number | null;
+  interestScore: number | null;
+  eligibilityScore: number | null;
+  weights: {
+    ability: number;
+    interest: number;
+    eligibility: number;
+  };
+}
+
 export type Lang = 'id' | 'en';
 
 export type SortKey = 'recommended' | 'country' | 'course' | 'university' | 'cost' | 'duration';
@@ -85,8 +104,12 @@ export interface CvProfile {
 
 export interface ProgramMatchResult {
   score: number;
+  isPersonalized: boolean;
   matchedSkills: string[];
   matchedCvKeywords: string[];
+  matchedInterestDomains: string[];
+  matchedInterestKeywords: string[];
   englishEligible: boolean | null;
   gpaEligible: boolean | null;
+  breakdown: MatchBreakdown;
 }
