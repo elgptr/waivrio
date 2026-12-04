@@ -33,6 +33,7 @@ import { ProgramList, type EnrichedProgram } from './components/ProgramList';
 import { DetailModal } from './components/DetailModal';
 import { WorldUniversitiesTab } from './components/WorldUniversitiesTab';
 import { NewsTab } from './components/NewsTab';
+import { FeedbackModal } from './components/FeedbackModal';
 
 const LS_LANG = 'waivrio_lang';
 const LS_THEME = 'waivrio_theme';
@@ -145,6 +146,7 @@ export default function App() {
   const [sortDir, setSortDir] = useState<SortDir>('desc');
 
   const [detailItem, setDetailItem] = useState<EnrichedProgram | null>(null);
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', isDark);
@@ -509,6 +511,7 @@ export default function App() {
           onToggleLang={() => setLang((l) => (l === 'id' ? 'en' : 'id'))}
           isDark={isDark}
           onToggleTheme={() => setIsDark((d) => !d)}
+          onOpenFeedback={() => setFeedbackOpen(true)}
           activeTab={activeTab}
           onTabChange={setActiveTab}
           totalProgramsCount={programsData?.totalCount || 0}
@@ -891,6 +894,8 @@ export default function App() {
           )}
         </footer>
       </div>
+
+      {feedbackOpen && <FeedbackModal lang={lang} onClose={() => setFeedbackOpen(false)} />}
 
       <DetailModal
         lang={lang}

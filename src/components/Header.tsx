@@ -1,5 +1,5 @@
 import {
-  Bookmark, Newspaper,
+  Bookmark, MessageSquarePlus, Newspaper,
   Globe2,
   GraduationCap,
   Languages,
@@ -17,6 +17,7 @@ interface HeaderProps {
   onToggleLang: () => void;
   isDark: boolean;
   onToggleTheme: () => void;
+  onOpenFeedback: () => void;
   activeTab: ActiveTab;
   onTabChange: (tab: ActiveTab) => void;
   totalProgramsCount: number;
@@ -33,7 +34,8 @@ export function Header({
   onTabChange,
   totalProgramsCount,
   universitiesCount,
-  savedCount
+  savedCount,
+  onOpenFeedback
 }: HeaderProps) {
   const copy = t(lang);
 
@@ -162,6 +164,14 @@ export function Header({
             >
               {savedCount}
             </span>
+          </button>
+          <button
+            type="button"
+            onClick={onOpenFeedback}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-[var(--fg-muted)] hover:bg-[var(--surface-subtle)] hover:text-[var(--fg)] transition cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)]"
+          >
+            <MessageSquarePlus className="w-4 h-4 shrink-0 text-[var(--primary)]" aria-hidden="true" />
+            <span>{lang === 'id' ? 'Saran' : 'Feedback'}</span>
           </button>
         </nav>
 
