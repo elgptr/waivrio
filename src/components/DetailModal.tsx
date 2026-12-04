@@ -5,6 +5,7 @@ import type { EnrichedProgram } from './ProgramList';
 import { t } from '../lib/i18n';
 import { getSkillLabel } from '../lib/taxonomy';
 import { buildFallbackSearchUrl, getDisplayDomain } from '../lib/urlHelper';
+import { getScholarshipLinks } from '../lib/scholarships';
 
 interface DetailModalProps {
   lang: Lang;
@@ -222,6 +223,31 @@ export function DetailModal({
             <p className="text-xs text-[var(--fg-muted)]">
               {copy.modalNormalTuition} <strong>{item.normalTuition}</strong>
             </p>
+            {(() => {
+              const links = getScholarshipLinks(item);
+              if (links.length === 0) return null;
+              return (
+                <div className="pt-2 mt-1 border-t border-[var(--border-subtle)] space-y-1.5">
+                  <div className="text-[11px] font-bold text-[var(--fg)]">
+                    {lang === 'id' ? 'Link Resmi / Daftar Beasiswa:' : 'Official Scholarship Portal(s):'}
+                  </div>
+                  <div className="flex flex-wrap gap-1.5">
+                    {links.map((s) => (
+                      <a
+                        key={s.url}
+                        href={s.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-semibold border border-[var(--primary)] bg-[var(--surface)] text-[var(--primary)] hover:bg-[var(--primary)] hover:text-[var(--primary-fg)] transition"
+                      >
+                        <span>{s.name}</span>
+                        <ExternalLink className="w-3 h-3" aria-hidden="true" />
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              );
+            })()}
           </div>
 
           <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface)] p-4 space-y-1">
