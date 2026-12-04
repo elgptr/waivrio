@@ -38,6 +38,10 @@ const LS_THEME = 'waivrio_theme';
 const LS_SAVED = 'waivrio_saved';
 const LS_INTEREST = 'waivrio_interest';
 
+function isDirectNonScholarship(p: ProgramItem): boolean {
+  return p.source !== 'Erasmus Mundus' && p.fundingType !== 'full_waiver' && p.fundingType !== 'partial_waiver';
+}
+
 function matchesProgramFilters(
   p: ProgramItem,
   opts: {
@@ -49,8 +53,9 @@ function matchesProgramFilters(
     selectedAppFees: Set<ApplicationFeeType>;
     sourceFilter: string;
     maxIelts: string;
+    directOnly: boolean;
   },
-  skip?: 'skills' | 'countries' | 'funding' | 'appFee'
+  skip?: 'skills' | 'countries' | 'funding' | 'appFee' | 'direct'
 ): boolean {
   if (skip !== 'skills' && opts.selectedSkills.size > 0) {
     if (!p.skills.some((s) => opts.selectedSkills.has(s))) return false;
@@ -67,6 +72,7 @@ function matchesProgramFilters(
   }
   if (opts.sourceFilter !== 'all' && p.source !== opts.sourceFilter) return false;
   if (opts.maxIelts !== 'all' && p.ieltsMin > parseFloat(opts.maxIelts)) return false;
+  if (skip !== 'direct' && opts.directOnly && !isDirectNonScholarship(p)) return false;
 
   if (opts.q) {
     const hay =
@@ -131,6 +137,7 @@ export default function App() {
   const [selectedCountries, setSelectedCountries] = useState<Set<string>>(new Set());
   const [selectedFunding, setSelectedFunding] = useState<Set<FundingType>>(new Set());
   const [selectedAppFees, setSelectedAppFees] = useState<Set<ApplicationFeeType>>(new Set());
+  const [directOnly, setDirectOnly] = useState<boolean>(false);
   const [maxIelts, setMaxIelts] = useState<string>('all');
   const [sourceFilter, setSourceFilter] = useState<string>('all');
   const [sortBy, setSortBy] = useState<SortKey>('recommended');
@@ -202,7 +209,8 @@ export default function App() {
       selectedFunding,
       selectedAppFees,
       sourceFilter,
-      maxIelts
+      maxIelts,
+      directOnly
     }),
     [
       deferredSearch,
@@ -212,7 +220,8 @@ export default function App() {
       selectedFunding,
       selectedAppFees,
       sourceFilter,
-      maxIelts
+      maxIelts,
+      directOnly
     ]
   );
 
@@ -241,6 +250,14 @@ export default function App() {
       counts[p.fundingType] = (counts[p.fundingType] || 0) + 1;
     }
     return counts;
+  }, [allPrograms, filterOpts]);
+
+  const directCount = useMemo(() => {
+    let count = 0;
+    for (const p of allPrograms) {
+      if (isDirectNonScholarship(p) && matchesProgramFilters(p, filterOpts, 'direct')) count += 1;
+    }
+    return count;
   }, [allPrograms, filterOpts]);
 
   const appFeeCounts = useMemo(() => {
@@ -345,6 +362,7 @@ export default function App() {
   const activeFilterCount =
     (search.trim() ? 1 : 0) +
     selectedAppFees.size +
+    (directOnly ? 1 : 0) +
     selectedFunding.size +
     (maxIelts !== 'all' ? 1 : 0) +
     selectedSkills.size +
@@ -435,6 +453,7 @@ export default function App() {
     setSelectedCountries(new Set());
     setSelectedFunding(new Set());
     setSelectedAppFees(new Set());
+    setDirectOnly(false);
     setMaxIelts('all');
     setSourceFilter('all');
     setSortBy('recommended');
@@ -597,6 +616,21 @@ export default function App() {
 
                       <button
                         type="button"
+                        aria-pressed={directOnly}
+                        onClick={() => setDirectOnly((v) => !v)}
+                        title={copy.quickDirectOnlyTooltip}
+                        className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border transition cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] ${
+                          directOnly
+                            ? 'badge-primary border-[var(--primary)]'
+                            : 'border-[var(--border)] bg-[var(--surface)] text-[var(--fg)] hover:border-[var(--primary)]'
+                        }`}
+                      >
+                        <span>{copy.quickDirectOnlyBtn}</span>
+                        <span className="opacity-80 tabular-nums">({directCount})</span>
+                      </button>
+
+                      <button
+                        type="button"
                         onClick={() => setMobileFilterOpen(true)}
                         className="lg:hidden inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border border-[var(--border)] bg-[var(--surface-subtle)] text-[var(--fg)] cursor-pointer"
                       >
@@ -663,6 +697,17 @@ export default function App() {
                           className="inline-flex items-center gap-1 badge-primary px-2.5 py-0.5 rounded-full text-[11px] font-semibold cursor-pointer"
                         >
                           <span>“{search.trim()}”</span>
+                          <X className="w-3 h-3" aria-hidden="true" />
+                        </button>
+                      )}
+
+                      {directOnly && (
+                        <button
+                          type="button"
+                          onClick={() => setDirectOnly(false)}
+                          className="inline-flex items-center gap-1 badge-primary px-2.5 py-0.5 rounded-full text-[11px] font-semibold cursor-pointer"
+                        >
+                          <span>{copy.quickDirectOnlyBtn}</span>
                           <X className="w-3 h-3" aria-hidden="true" />
                         </button>
                       )}
