@@ -2,7 +2,7 @@ name: Sync Global Master's & University Data
 
 on:
   schedule:
-    - cron: '0 3 1 * *'
+    - cron: '0 3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -21,16 +21,18 @@ jobs:
           node-version: '22'
 
       - name: Run data aggregation pipeline
-        run: node scripts/sync-data.mjs --verify-links
+        run: |
+          node scripts/sync-data.mjs --verify-links
+          node scripts/sync-news.mjs
 
       - name: Commit updated datasets if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add public/data/programs.json public/data/universities.json
+          git add public/data/programs.json public/data/universities.json public/data/news.json
           if git diff --staged --quiet; then
             echo "No dataset changes."
           else
-            git commit -m "chore(data): monthly global Master's & university sync"
+            git commit -m "chore(data): daily global Master's, university & news sync"
             git push
           fi

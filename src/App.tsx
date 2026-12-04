@@ -32,6 +32,7 @@ import { KpiStrip, type KpiMatchMode } from './components/KpiStrip';
 import { ProgramList, type EnrichedProgram } from './components/ProgramList';
 import { DetailModal } from './components/DetailModal';
 import { WorldUniversitiesTab } from './components/WorldUniversitiesTab';
+import { NewsTab } from './components/NewsTab';
 
 const LS_LANG = 'waivrio_lang';
 const LS_THEME = 'waivrio_theme';
@@ -843,6 +844,8 @@ export default function App() {
             loading={loadingUniversities}
           />
         )}
+
+        {activeTab === 'news' && <NewsTab lang={lang} />}
 
         {activeTab === 'saved' && (
           <div className="space-y-3.5">

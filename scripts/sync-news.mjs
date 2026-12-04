@@ -1,0 +1,90 @@
+import fs from 'node:fs';
+import path from 'node:path';
+
+const FEEDS = [
+  {
+    lang: 'en',
+    tag: 'Tuition-Free',
+    url: 'https://news.google.com/rss/search?q=%22tuition-free%22+OR+%22free+tuition%22+university+OR+college+when:30d&hl=en-US&gl=US&ceid=US:en'
+  },
+  {
+    lang: 'en',
+    tag: 'Free Application',
+    url: 'https://news.google.com/rss/search?q=%22free+application%22+OR+%22application+fee+waiver%22+university+OR+master+when:30d&hl=en-US&gl=US&ceid=US:en'
+  },
+  {
+    lang: 'id',
+    tag: 'Sekolah / Kuliah Gratis',
+    url: 'https://news.google.com/rss/search?q=%22kuliah+gratis%22+OR+%22sekolah+gratis%22+OR+%22bebas+biaya+pendaftaran%22+when:30d&hl=id&gl=ID&ceid=ID:id'
+  }
+];
+
+function decodeXml(str) {
+  return str
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .trim();
+}
+
+function parseItems(xml, feed) {
+  const items = [];
+  const matches = xml.matchAll(/<item>([\s\S]*?)<\/item>/g);
+  for (const m of matches) {
+    const block = m[1];
+    const title = decodeXml((block.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '');
+    const link = decodeXml((block.match(/<link>([\s\S]*?)<\/link>/) || [])[1] || '');
+    const pubDate = decodeXml((block.match(/<pubDate>([\s\S]*?)<\/pubDate>/) || [])[1] || '');
+    const source = decodeXml((block.match(/<source[^>]*>([\s\S]*?)<\/source>/) || [])[1] || 'Google News');
+    if (!title || !link) continue;
+    const ts = Date.parse(pubDate) || Date.now();
+    items.push({
+      id: Buffer.from(link).toString('base64url').slice(0, 16),
+      title: title.replace(/\s*-\s*[^-]+$/, '').trim() || title,
+      link,
+      source,
+      tag: feed.tag,
+      lang: feed.lang,
+      publishedAt: new Date(ts).toISOString()
+    });
+  }
+  return items;
+}
+
+async function main() {
+  const all = [];
+  for (const feed of FEEDS) {
+    try {
+      const res = await fetch(feed.url, { headers: { 'User-Agent': 'WaivrioBot/1.0' } });
+      if (!res.ok) continue;
+      const xml = await res.text();
+      all.push(...parseItems(xml, feed));
+    } catch (err) {
+      console.warn(`Feed failed (${feed.tag}):`, err.message);
+    }
+  }
+
+  const seen = new Set();
+  const deduped = all
+    .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt))
+    .filter((item) => {
+      const key = item.title.toLowerCase().slice(0, 60);
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    })
+    .slice(0, 40);
+
+  const outPath = path.resolve('public/data/news.json');
+  fs.mkdirSync(path.dirname(outPath), { recursive: true });
+  fs.writeFileSync(
+    outPath,
+    JSON.stringify({ updatedAt: new Date().toISOString(), count: deduped.length, items: deduped }, null, 2)
+  );
+  console.log(`Saved ${deduped.length} news items to public/data/news.json`);
+}
+
+main();

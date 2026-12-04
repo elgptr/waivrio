@@ -1,5 +1,5 @@
 import {
-  Bookmark,
+  Bookmark, Newspaper,
   Globe2,
   GraduationCap,
   Languages,
@@ -10,7 +10,7 @@ import type { Lang } from '../types';
 import { t } from '../lib/i18n';
 import { WaivrioLogo } from './WaivrioLogo';
 
-export type ActiveTab = 'explorer' | 'universities' | 'saved';
+export type ActiveTab = 'explorer' | 'universities' | 'news' | 'saved';
 
 interface HeaderProps {
   lang: Lang;
@@ -127,6 +127,19 @@ export function Header({
             >
               {universitiesCount > 0 ? universitiesCount.toLocaleString() : '10.2k+'}
             </span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => onTabChange('news')}
+            className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] ${
+              activeTab === 'news'
+                ? 'bg-[var(--primary)] text-[var(--primary-fg)]'
+                : 'text-[var(--fg-muted)] hover:bg-[var(--surface-subtle)] hover:text-[var(--fg)]'
+            }`}
+          >
+            <Newspaper className="w-4 h-4 shrink-0" aria-hidden="true" />
+            <span>{lang === 'id' ? 'Berita' : 'News'}</span>
           </button>
 
           <button
