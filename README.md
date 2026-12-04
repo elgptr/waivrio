@@ -4,6 +4,8 @@
 
 # Waivrio — Global Master's & Free Waiver Consultant
 
+**Live App:** [https://elgptr.github.io/waivrio/](https://elgptr.github.io/waivrio/)
+
 **Waivrio** is an open-source, bilingual (**English & Bahasa Indonesia**) Master's degree & tuition-waiver discovery platform. It combines live official university & government program catalogs with a **100% offline, instant browser PDF CV analyzer** so applicants worldwide can match their skills, IELTS/TOEFL score, and GPA to tuition-free and full-waiver Master's programs.
 
 > **Waivrio** adalah aplikasi konsultan pendidikan S2 (*open-source*, dwi-bahasa **Indonesia & Inggris**) untuk menyaring program Master dunia berdasarkan keahlian, CV PDF secara offline, negara tujuan, syarat bahasa Inggris (IELTS/TOEFL), durasi, dan skema *Free Tuition / Full Waiver*.
