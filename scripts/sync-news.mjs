@@ -27,7 +27,12 @@ function decodeXml(str) {
     .replace(/&gt;/g, '>')
     .replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'")
+    .replace(/&nbsp;/g, ' ')
     .trim();
+}
+
+function stripHtml(str) {
+  return decodeXml(str).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 }
 
 function parseItems(xml, feed) {
@@ -35,15 +40,19 @@ function parseItems(xml, feed) {
   const matches = xml.matchAll(/<item>([\s\S]*?)<\/item>/g);
   for (const m of matches) {
     const block = m[1];
-    const title = decodeXml((block.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '');
+    const rawTitle = decodeXml((block.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '');
     const link = decodeXml((block.match(/<link>([\s\S]*?)<\/link>/) || [])[1] || '');
     const pubDate = decodeXml((block.match(/<pubDate>([\s\S]*?)<\/pubDate>/) || [])[1] || '');
     const source = decodeXml((block.match(/<source[^>]*>([\s\S]*?)<\/source>/) || [])[1] || 'Google News');
-    if (!title || !link) continue;
+    const rawDesc = (block.match(/<description>([\s\S]*?)<\/description>/) || [])[1] || '';
+    if (!rawTitle || !link) continue;
+    const title = rawTitle.replace(/\s*-\s*[^-]+$/, '').trim() || rawTitle;
+    const summary = stripHtml(rawDesc) || title;
     const ts = Date.parse(pubDate) || Date.now();
     items.push({
       id: Buffer.from(link).toString('base64url').slice(0, 16),
-      title: title.replace(/\s*-\s*[^-]+$/, '').trim() || title,
+      title,
+      summary,
       link,
       source,
       tag: feed.tag,
