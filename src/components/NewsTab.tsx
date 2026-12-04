@@ -61,7 +61,7 @@ export function NewsTab({ lang }: { lang: Lang }) {
         <div>
           <h2 className="text-base font-bold text-[var(--fg)] flex items-center gap-2">
             <Newspaper className="w-4 h-4 text-[var(--primary)]" aria-hidden="true" />
-            {lang === 'id' ? 'Berita Sekolah & Kuliah Gratis' : 'Free Education & Tuition-Free News'}
+            {lang === 'id' ? 'Berita Kuliah Gratis (Universitas)' : 'Tuition-Free University News'}
           </h2>
           <p className="text-xs text-[var(--fg-muted)] mt-0.5">
             {lang === 'id'

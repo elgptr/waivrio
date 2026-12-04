@@ -1,57 +1,7 @@
 {
-  "updatedAt": "2026-12-04T02:59:13.623Z",
+  "updatedAt": "2026-12-04T03:00:00.712Z",
   "count": 40,
   "items": [
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Hore! Warga Surabaya Desil 3 dan 4 Berpeluang Kuliah Gratis",
-      "summary": "Hore! Warga Surabaya Desil 3 dan 4 Berpeluang Kuliah Gratis Bicara Surabaya",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGdLeEV5MHhObWR2REVCM2Z5NFEwbDhQYWhxemMwYS1wakZ1VGE5MkpXZmJWYmpTeVduUTA0RHdHNWJMRkZqX2JJenpzRmdORVY4MEwtUGRlbEd3cW9keWt4bDRUdWI5MzU5eDlid2FoNXhjT081Z21nSTBxS1ljMGx4UXZXOExXVEtMOHZzVzJON0w0dmowTjc1bmotM3dRX2RweXB3?oc=5",
-      "source": "Bicara Surabaya",
-      "tag": "Sekolah / Kuliah Gratis",
-      "lang": "id",
-      "publishedAt": "2026-12-04T00:47:00.000Z"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Alamo Promise gets its largest private gift yet",
-      "summary": "Alamo Promise gets its largest private gift yet San Antonio Report",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOVpHTVhyM2VBaWwwaE9NYjJnb3Nfbkk1a2Nsa2lGaVJXNU5YbFA4N0h3U0JqVkVHNkRKMmpmaEdoenBSMjI2NUtlWHU2NDlLakhSZmRHaVpqREJVSFB6VmdoczNJTEJncUNqZ1RULUVyVEtaNXhFQ0F3bUZROHM3YU50Q3I2dXZNQmJhSVV3VDROTGFla2VKbGJ2U1VnQk0yNDY4?oc=5",
-      "source": "San Antonio Report",
-      "tag": "Tuition-Free",
-      "lang": "en",
-      "publishedAt": "2026-12-03T20:17:22.000Z"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Yavapai College offers tuition-free learning opportunities for high school students",
-      "summary": "Yavapai College offers tuition-free learning opportunities for high school students Prescott Daily Courier",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdGk4RHl5bHJNcTVYTlp3VzdFWk9LaVhfa0FDVzllTmhRUE5VWUdFVk14bVFLTThhN3NudkVjaTVYRzF5TlRsNjR1c20zaUh1YmtTVnowQU1rcVdjMWZDZnQzZ0NlRUcwMG95amE4TVJLVExBSHpiLW9mSEtUQWprZmtuRDZQc1BNYmdYaUlGSDBVTWR2U0tQQUlvVHg1SThHcHVkaUdiZ3hpUWxYS29CYXNqQlNNX1FQVEp4RVdFUTdQM0V2NkdSVDg2YlhicC1Eb0hDNlNZdERZcGwzZnlnQ1d4QW43SV9hYjBfVFo2LTE3bFVrY3c?oc=5",
-      "source": "Prescott Daily Courier",
-      "tag": "Tuition-Free",
-      "lang": "en",
-      "publishedAt": "2026-12-03T18:38:00.000Z"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Beasiswa Cilegon Juare 2026 Diperluas, Siswa SMA hingga MA Berkesempatan Kuliah Gratis",
-      "summary": "Beasiswa Cilegon Juare 2026 Diperluas, Siswa SMA hingga MA Berkesempatan Kuliah Gratis Berita Cilegon",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa1lWQmNEemNPdnNPeldicDRRZDI0TDF6bFFRZnhYbmh5RW0xVGhzdlpRblJpaHd3YjVubTNjNVJCa2ozWmtrUFdVZmgtd3dSbFZhbUZYWHVyMFFOTGk0UUlXdHlIWFh1Zm1PSDRhb2gwV2tNckRYRWVjWmxRRXdoSGVHYmxpc3hzbUs2YkxoemdPWXg5UGx1TEJiUUJyaEk3TkxGWGpIVVJyUTlZMFh5NmdfUm5JSzlFejJteDZVZkR3OWE1WlNEYk03d2tHd0pZZ0loRw?oc=5",
-      "source": "Berita Cilegon",
-      "tag": "Sekolah / Kuliah Gratis",
-      "lang": "id",
-      "publishedAt": "2026-12-03T17:39:34.000Z"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Dampingi Gubernur Banten, Wali Kota Cilegon Pantau Sekolah Gratis, MBG dan SPMB di Kota Cilegon",
-      "summary": "Dampingi Gubernur Banten, Wali Kota Cilegon Pantau Sekolah Gratis, MBG dan SPMB di Kota Cilegon Berita Cilegon",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSUVYVlVfMjRYa0JRYmpMTmJKaGwyODFnSUtNRDdBLXNKNzBZdmZaMGgyRXk4bG54ZDZSQkZoRWd2cHVNNTJFOFZXaFFGemJWRm5EX2U1MUVUU0NOTTBDVVRFcjFnNTRIWFJtaGEwVkc3ZTRCT20wRmt0Ui10NlBLbTRvUG85X0EzY2JvcXBsRmhkVHV6RDBDRHo1bGFmaVdWRWRPY1QyX01pd0RzYURmVW5qR0RNT1duRTltSURRSUl2dWQ2c1lWdWlCMXh0QlVFNTZVQWlfTVp1ZkREZmJ1eg?oc=5",
-      "source": "Berita Cilegon",
-      "tag": "Sekolah / Kuliah Gratis",
-      "lang": "id",
-      "publishedAt": "2026-12-03T17:09:48.000Z"
-    },
     {
       "id": "aHR0cHM6Ly9uZXdz",
       "title": "Hartford city workers get tuition breaks at UHart, University of St. Joseph",
@@ -74,63 +24,43 @@
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Program Sekolah Gratis Buka Harapan Baru bagi Anak Berkebutuhan Khusus di Banten",
-      "summary": "Program Sekolah Gratis Buka Harapan Baru bagi Anak Berkebutuhan Khusus di Banten Pemerintah Provinsi Banten",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRU41eDlyVTVVdnZPYUJFOTdmYWJBbFdvWTJIUTBQemdGVHRLMGVFSW52SjN0RHRnMDFybWdOcFJPQ3VDZFd1Nml5eUxhNmM2RmNNdVNiaThnZTNCbE02N1JMUkJTM0huUVFaTUhQbFBROG1Mbml5eFp3YXBpRkd3ZzdYZkNvMDlZNVpMVUtPTTRyb2d1QlM5RW9uUlhSaW9QdGdlT21SeTRXbU05REo0YzZn?oc=5",
-      "source": "Pemerintah Provinsi Banten",
-      "tag": "Sekolah / Kuliah Gratis",
+      "title": "Pemkab Berau Dukung Wacana Kuliah Gratis Nasional, Beasiswa Berau Cerdas Dinilai Belum Cukup",
+      "summary": "Pemkab Berau Dukung Wacana Kuliah Gratis Nasional, Beasiswa Berau Cerdas Dinilai Belum Cukup Radar Berau",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeEhvTFhadHpOR3ZpcUpFMXFiM2RHTDljMTBKRUV5bDVzcUVUcFhvMGVRR09lb09zTEVwS0kwWkQtWENtcEpLTU8zSUwwbnZQdldXWTg3bXZnaWZWOVFrTDRKUTdESDcxZnZHcEp1RTE2a2JDOGRSWFRRei03VFJQOGlDRjBLOTgwUUtHcjBpMXFSeWJENF95V21YYk1RaENZWDEtcm50LS1Wc282czVUeDdMakFiQQ?oc=5",
+      "source": "Radar Berau",
+      "tag": "Kuliah Gratis",
       "lang": "id",
-      "publishedAt": "2026-12-03T11:09:22.000Z"
+      "publishedAt": "2026-12-03T10:55:20.000Z"
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Dua Tahun Menjabat Andra Soni, DPRD Banten Apresiasi Realisasi Sekolah Gratis bagi 133 Ribu Siswa di 1.000 Lebih Sekolah | Pemerintahan",
-      "summary": "Dua Tahun Menjabat Andra Soni, DPRD Banten Apresiasi Realisasi Sekolah Gratis bagi 133 Ribu Siswa di 1.000 Lebih Sekolah | Pemerintahan titiknol",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQU2s2OTJNZDhRZlByQ05EdzR0SGg4cFVucHZuLXdCVUlzU3VLTUlSYU45SXF0UGl3YXhWSEhMR2FJM2tlUHdvT05kaWZDN1FUNkFIZmhqUVN3STY2bTVLTVZwc3NNbExrRWRUOHE4ZjZHcjdDT254YkJhWlB4a3NXT0tyaDJnZGpDS0xQWjdlTTd6akp0MWtkNzlDc0lNREhDVTVHWFBjaHVJMnBuMzdVYUY4S21VX3lEY1FZRkEtVlVrSWF4c2VjMTl5czdkTmFuMG9UTDFyNVlVMEh4TUNLZnplazNEM3kyR1lv?oc=5",
-      "source": "titiknol",
-      "tag": "Sekolah / Kuliah Gratis",
+      "title": "Mahasiswa S1 dan D4 Bisa Kuliah Gratis 1 Semester di Amerika! Global Ugrad 2027 Dibuka",
+      "summary": "Mahasiswa S1 dan D4 Bisa Kuliah Gratis 1 Semester di Amerika! Global Ugrad 2027 Dibuka Media Pakuan",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONEM4Y2FkVE83c0pmc2J2c19xQWFfWUNweHZjNy1MbUd4Y1RHeFBkTG5zZmI2QzJkZHVDUk9ZWnBNZk5OQ0dsNmpQV0Vud291WmRRTVlIMlY2Q1BIUDNZd1Z3cDE4ck00MWsxa3NUM194RVNsS0pZRmx6b0dzVk9Rb3NISVhBZkxtRnpFZVd6anhCQ3dpU1lQUzJXaFJKZmJqZGw2cXU4cXFUZ3MxQjJITGJueFQtWEUyc3dNcXFFbEVJT2E3V2Q4SXc5SjVUWS0tVUZzeDZKWUxMNm1xOWZMcQ?oc=5",
+      "source": "Media Pakuan",
+      "tag": "Kuliah Gratis",
       "lang": "id",
-      "publishedAt": "2026-12-03T07:38:47.000Z"
+      "publishedAt": "2026-12-03T09:14:00.000Z"
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
-      "title": "KHBS Kalteng Siapkan Kuota Kuliah Gratis 10 Ribu",
-      "summary": "KHBS Kalteng Siapkan Kuota Kuliah Gratis 10 Ribu Cyrustimes.com",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdUcwT09jWklqTE9jSjVucktlckc1VFpsUHhhMG5CT0k1aEc1RzRXWjZCUndRalhjdHl4dTRXX3k5eXZPSE1BLTc1S3psaEpnODFVT3NSSFphUkszSUJGSUVTaVZxOEFSX2VpaC1uTVVRSnFXRDlIaVpKV19XSHVUTzJYcU1UV0JERU9pUWtwOA?oc=5",
-      "source": "Cyrustimes.com",
-      "tag": "Sekolah / Kuliah Gratis",
+      "title": "Kuliah Gratis hingga Digaji Perusahaan, Unikama Buka Jalan Mahasiswa ke Taiwan",
+      "summary": "Kuliah Gratis hingga Digaji Perusahaan, Unikama Buka Jalan Mahasiswa ke Taiwan Hai Malang",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTFU2cDU2c1g4X0t5VV8wcG1hSmUzUVhCYkJRYlpVdlJXZ1VjcGoxQjN5SW9iMmlmQUdyc09EQlpuMm00bnZ3clpWaEducEpWSFJvMEZuQVZoT3F4TDFNamprVndvYldFNTJqVEVvZktMWnR0b09sUVlXY1k4cnRPRDZmdVdFdXZ1Qkt2S1FjNE9uX1BMeGQtckVUVVRITTgyaUhJVFIwS0xGYjRrT19zUg?oc=5",
+      "source": "Hai Malang",
+      "tag": "Kuliah Gratis",
       "lang": "id",
-      "publishedAt": "2026-12-03T07:00:00.000Z"
+      "publishedAt": "2026-12-03T06:45:36.000Z"
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Kabar dari Lebak, 9.632 Siswa Dapat Sekolah Gratis dan 500 Rumah Dialiri Listrik",
-      "summary": "Kabar dari Lebak, 9.632 Siswa Dapat Sekolah Gratis dan 500 Rumah Dialiri Listrik Kompas.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeHZnUVpDdlVyNjQtYUxYc1kwTi0tcFkySXBieU1CV3pZUHI5TE04eTBwZUk2RVZNU2tTUlMza1pGbFN5MGZxb3pyb1VtMzZsMUJaLS1lSjk3bHRlSDJBZ3hPcGlOX2w1QlJFX25rY2NSbm15NkhJR24zLXlQcXFTNjA2WFVYS3BjNGJ4cVJpdmVQODhMT0dkaVJla0dacUl0M0tXMXQwZ0hQcjFpZ01tR3Q2OW9nZXVnYTFESU1RMkNkdw?oc=5",
-      "source": "Kompas.com",
-      "tag": "Sekolah / Kuliah Gratis",
+      "title": "Pemerintah Siapkan 3 Skema Kuliah Gratis di PTN Mulai 2027, Anggaran Capai Rp 86,88 Triliun",
+      "summary": "Pemerintah Siapkan 3 Skema Kuliah Gratis di PTN Mulai 2027, Anggaran Capai Rp 86,88 Triliun Portal JTV",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT3JXNE51T1ZMUWhQeHdzSFlieTQzekVZQm1DWDJXWUV2QTYwMzBSVDJEQ0ZReTFNMzBvWVIxWm9WTmRsOHk3Z0VYWVRtREY1MDhZT1pBdmlITThOeWVmRlg3NmtPNl90YXAtV0pqeXNiZk5kUzFLcmVaVnpOYTBJajRRRUt6d2p1LU1aTmpweXNvWEVaQ0dMWjJkNTBKV1VpOHR1S1ZQd0ZVckkxd0J0QjNKWjQ4M0k?oc=5",
+      "source": "Portal JTV",
+      "tag": "Kuliah Gratis",
       "lang": "id",
-      "publishedAt": "2026-12-03T02:11:00.000Z"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Pemprov Banten Perkuat Kolaborasi dengan Lebak, Infrastruktur hingga Sekolah Gratis Jadi Prioritas",
-      "summary": "Pemprov Banten Perkuat Kolaborasi dengan Lebak, Infrastruktur hingga Sekolah Gratis Jadi Prioritas rmbanten.com",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVTRDWWtpVHZMRTVka1BEQVRDU0dGQU9QZkQ3Q1A2SXV6MnRSOUctb0loY1FJRGljXzJleFNIcXBhZUJPZS1QY19kNEtCTHFLamRiVnNSVlBPaHRUU3JzTUVKcmxQTUxsblRHR1FuT01SVzRLb0tzLXN1WEFzZ0JXSWtTMmpvTUI5NlBhbVN6WXdLNVFIS0Ftd1o5b25aSk9IbEJZMkZ3bTB4WmRvQlJwOUtJcEs4Y2xsdENHel96dGdraTg?oc=5",
-      "source": "rmbanten.com",
-      "tag": "Sekolah / Kuliah Gratis",
-      "lang": "id",
-      "publishedAt": "2026-12-03T01:49:00.000Z"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Pemkab Inhu Salurkan 14.054 Setel Seragam Sekolah Gratis",
-      "summary": "Pemkab Inhu Salurkan 14.054 Setel Seragam Sekolah Gratis RiauSky.com",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa25zRjF4MDcyOVpRaTJfX0lwQ1U0eWFfZHlUZndvSG9hczM0akM3VlI0UVNzUVF0LXdCdWJ1YnViaV9PN2RFR3YxYldSRkxQS0hHQ3BrYzlkWjA1cHUzYTFtdmg0SGZaS3NaeHhEcnRyMEpjZzlXaFUxM0FPSVowR3JXZU1zemMycExQMzE0NTlsV25OOW9Od9IBlwFBVV95cUxOeGphaFNPcjEzaC1TZ1ZCcWxDOFBIbmxOQkY4YUhlYkNWc01QT2VwRlZOWWxUV0ZOX0RENEJRZUFpOUh2TUN3Vm8zM1hfRXdtYjhLc2szNF9NMlEyNDU3YXplRGFjazgweEphZDRCN3oyZkc0YnBQS0tMcjU3aWVOYnpkMUdma1JhbWJ4SWtCRlZ3Zms0OGtv?oc=5",
-      "source": "RiauSky.com",
-      "tag": "Sekolah / Kuliah Gratis",
-      "lang": "id",
-      "publishedAt": "2026-12-03T00:35:18.000Z"
+      "publishedAt": "2026-12-03T03:44:00.000Z"
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
@@ -138,9 +68,19 @@
       "summary": "Kuliah Gratis di Belgia KU Leuven-ASEAN, Sekali Daftar Bisa buat 3 Jenis Beasiswa detikcom",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdjZWSmN3NHpmcWxrNzNxLXI1MzE0bC05NlVuT1IyaHBkeFc0Y0dLdFJvNHNDaVdNU1NWZ0stdzRhbEpjcHl3MFU4azNaTHNkYWI3OS1yV1UtMDhmRnVLd2VZVUNmTWktQUg1RzNFSTlhSzdmdW1vbXpqX2JIZC1TelkzcVVFekxfODVJZFJSZndkZ2o4a0s0RVZXYkpoREpoUnZETkJJLXJ4aHZ2N0pvR19jbTZlY29PbGtlS2lzQ3d6MVXSAcgBQVVfeXFMTVBrVkxiaFV2UUVvRVFETUVpZlp3VzBYT1g1bFRIUXlBOExGTUZWUFQ2QVljbkZ2RWJ4M1BjVmdQUVdOa2ZBd0FvamtUOXdLaVB4MU9jR3pXZFdfdWNDWkhQLW9uWHFkLWNleS1yZmR2REdZeFpiSng0SFZMNFBDVTQyX3VoRVRTOFJZMWFMeVhWSTF0MThReVlwc0RfVVZLUzNFREFDTUtMaGsybW1XUHNVbHZSS0ZJZjdrR0JaNktBVGZnRXBweWY?oc=5",
       "source": "detikcom",
-      "tag": "Sekolah / Kuliah Gratis",
+      "tag": "Kuliah Gratis",
       "lang": "id",
       "publishedAt": "2026-12-03T00:30:00.000Z"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Questions Remain in the Wake of College Board Cyberattack",
+      "summary": "Questions Remain in the Wake of College Board Cyberattack The Daily Signal",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5dUVXTVFQUEhsVFIxM1ZsVFY5MGxScUlnVE8xNUU2Z2FURkF5THBTbVpqcWhRRm8zcW9ZSVU4UzVqX1pOc0lYOHE1elhtY19rRGZwVG5tdmRNd1BwZmdTSnNuOEVtbUYyLTVzQmdoblJrWWM?oc=5",
+      "source": "The Daily Signal",
+      "tag": "Free Application",
+      "lang": "en",
+      "publishedAt": "2026-12-02T21:15:03.000Z"
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
@@ -158,39 +98,9 @@
       "summary": "Cara Memperbarui Data Desil DTSEN untuk Syarat KIP Kuliah dan Rencana Kuliah Gratis 2027 eduinsights.id",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdHd4OTkyM3VDWERLMi1KQ3A1VXdUZFBBUHBmbHhRZGVTN1pnXzBPY2VLOG9LcU9WX0lQQWlzUjMwWUdyQ0tDajg5MW9hMDZERHRVQmNUenR5cFZFVXFQSkJtUGxfOUVHYVZ4dmdjUUxsaF9VNjhwRFhKN3d2eUUyNU0wNkREb1Y5X0JCTFI0NFpySjBkQmszU2o5MHhBeFNLMnl2NFBGZVVxaVpmTlhfaUV3?oc=5",
       "source": "eduinsights.id",
-      "tag": "Sekolah / Kuliah Gratis",
+      "tag": "Kuliah Gratis",
       "lang": "id",
       "publishedAt": "2026-12-02T12:55:05.000Z"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Kelas Kemangi Surabaya Wisuda 6.402 Peserta, Sekolah Gratis",
-      "summary": "Kelas Kemangi Surabaya Wisuda 6.402 Peserta, Sekolah Gratis Nahdlatul Wathan Online",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Rb3YyZU9FZE5haXh0N2xIcWVLeElZWGVjd1VaTjAyb29jbVV4ZlhMcjROeHNSUHRwM2VTa3k4MUtkM3hKSFQ4eGpHeEhoLXlSdjhFSTVhWVZwWTNEV3RnU3ljQTNNUkFuUUNXUDkyMGJYRVlEcnY4?oc=5",
-      "source": "Nahdlatul Wathan Online",
-      "tag": "Sekolah / Kuliah Gratis",
-      "lang": "id",
-      "publishedAt": "2026-12-02T12:48:20.000Z"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "APBD Bontang 2027 Turun Rp285 Miliar, Seragam Sekolah Gratis hingga Bantuan Sosial Tetap Berjalan",
-      "summary": "APBD Bontang 2027 Turun Rp285 Miliar, Seragam Sekolah Gratis hingga Bantuan Sosial Tetap Berjalan Seputar Fakta",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTXZJVlp2SXU0eHJmNlhxWlpfQWNWUzNzQnFUWUJQQXdfQWtONEVsUU80eEVKckRZQmR0VktHLWh0a05VSEhybEVuVERMOVFJUFoxMVBRaEIzRF8yMDVEZEx1YmNrN29HdHJmZ1IwZldTdmFOalFzemVlOFFfNVhESEd1Zm9LVnZ2cFhLUHhhOEdldExnclJtaGpoUnBUbkU1cmE3V0Ywcm1kSTBwZW9scXpDNHQ2akgtM3JXSEE3U2luNGUtZ2RhNXBQUmF6R09uOVRrTV9uZ1k0X2M?oc=5",
-      "source": "Seputar Fakta",
-      "tag": "Sekolah / Kuliah Gratis",
-      "lang": "id",
-      "publishedAt": "2026-12-02T12:33:02.000Z"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Gelar Wisuda Kelas Kemangi 2026, Pemkot Surabaya Jamin Sekolah Gratis Bagi Keluarga Bebas KDRT dan Narkoba",
-      "summary": "Gelar Wisuda Kelas Kemangi 2026, Pemkot Surabaya Jamin Sekolah Gratis Bagi Keluarga Bebas KDRT dan Narkoba Pemerintah Kota Surabaya",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTkItSFFfb01zMVBDU3pDRWFTMzkyUm5PUUhsbUhzQjl2S0dkT2pqYlQ2YjFkb0RNZmlpbmJIQlRremEyRFpMdkZzc2JVaDQwVmdsck4yMU9aUkZJZndodE1wLWV4d1F0MDRHZ1FFM0h4Y29SMUtNRWN4Y0tFUi1MZ29fSWpJcW5BaXBYYnVSNGJoMW1HbGVDY05qcGE1X0NWbDd6UWNhX1NTR2dsb0RwNnlYTTdqalczTU9BTVN1dFFzcmhQMURUTEZSdWE5enZGNUtWZ2NHbnRBbnN2WFR1RmhB?oc=5",
-      "source": "Pemerintah Kota Surabaya",
-      "tag": "Sekolah / Kuliah Gratis",
-      "lang": "id",
-      "publishedAt": "2026-12-02T11:50:26.000Z"
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
@@ -198,29 +108,49 @@
       "summary": "Pemerintah Siapkan Tiga Skema Pembiayaan Kuliah Gratis di PTN Mulai Tahun 2027 eduinsights.id",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSGVTb2tQelF6SnFWSkZDQ1hPMW5pa2xaOU91dUJ2WWh6RUlkUmpVc1o0ZEFHQ3ZSRlNDZ2hUcDVCR2JWZkFSaVhxQ3lnUkhIalBXYmpKTEZLUnRGVW1jdHBBUTR0THpVRW03MExsWGZiRXZreC1SUk1qY0hiYUNDTnpYNjlBT3YyLU1xX2tra0UyUGdReDZtZmN5NTdsTHdiaG1pQQ?oc=5",
       "source": "eduinsights.id",
-      "tag": "Sekolah / Kuliah Gratis",
+      "tag": "Kuliah Gratis",
       "lang": "id",
       "publishedAt": "2026-12-02T10:18:10.000Z"
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Pegang Kartu Huma Betang Sejahtera, Sekolah hingga Kuliah Gratis, Pemprov Kalteng Pastikan Biaya Pendidikan Ditanggung",
-      "summary": "Pegang Kartu Huma Betang Sejahtera, Sekolah hingga Kuliah Gratis, Pemprov Kalteng Pastikan Biaya Pendidikan Ditanggung mmckalteng",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRFdHaDlTd08wZ21HdUpCSGd3aGRHUWRDMmY5NktOTWlXZU9fYmJjcDFiY2g5anFRMDFrWEtOcVU1b0t2RTJ0a1cwaEpVTWpRcTczaldvZ2UzdTlkS2h6Nm9qSHQ5VmhYaVFEa3FDclZkM3JMT1F5bUhINjNhdDNtaXl1WDdRb05XMndLZi1wbHhQR2RROXRIRXRWQlhBT1hwN0owZlNPSDM2cnIzWHVOdjBEMXd3Z0FoMGpyeVZrRzZIU2FqT1FHdjNIQ05NNWRTUUhvSE5BMG5VYl82VERpWS1TRlBuam9ic2x1N1J5S2RoZw?oc=5",
-      "source": "mmckalteng",
-      "tag": "Sekolah / Kuliah Gratis",
+      "title": "DPR Dorong Program Kuliah Gratis Libatkan Kampus Swasta",
+      "summary": "DPR Dorong Program Kuliah Gratis Libatkan Kampus Swasta IDN Times",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPal85dFg4T0RmdVlRRUloQ1BwYkNvT3Q4WlR0Yk5fNENhRGV3Ymwwb2ppdHYtUi10aUh2cWhrVXlnOUxtNlVES0FDVTFsZ3ZtRmFDMkwzMkZvejc1VU1jcmd4bzd4RGRETVVUTUNsU3JsOWk3aGRRQjhNcVNEcUhjdDVOeEk3Y05u0gGOAUFVX3lxTE1xdFdScmh3NUNmNGt1M1ZUa0haTDJha3ZmVzFzbGhrM1VkQmlqejA1dWRFWmhwMjNkdUVCVS02T3NWZW5pSHZDZjJ4a3oyc3VFWG0xamo4N1BWVnZDeWgyYnozZlRFa3BLcURTRWRvQ2Z3QThkaHVEbi1VTHBfaExaemhSMGpvb1hzWFhQUUE?oc=5",
+      "source": "IDN Times",
+      "tag": "Kuliah Gratis",
       "lang": "id",
-      "publishedAt": "2026-12-02T08:44:00.000Z"
+      "publishedAt": "2026-12-02T05:59:18.000Z"
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Kemenag Pandeglang Tegaskan MA Penerima Program Sekolah Gratis Dilarang Pungut Biaya, 45 Madrasah Jadi Sasaran",
-      "summary": "Kemenag Pandeglang Tegaskan MA Penerima Program Sekolah Gratis Dilarang Pungut Biaya, 45 Madrasah Jadi Sasaran Gerbang Patriot",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVlhjVUdjUWl6X2dSTVFjZkNhLVBKdGxjcVVRQjNmN0RVX2lIemp4LUpnVkZzb1BGcmRpckhxbnZtX0lsMTA2TWtXRVpxODFVWjh3MDNaZEFJbVZIN1FHblI1UEhaVVZTa0JYTlhtX0xRbVZMa25Ua20xQ0I3cklpbWJscDA4ejJTSDlKR05YVFVKSnpCZU9EWDhXSHhuam84TlllWmhNVnpiMUVmZWVMZEpQRDVOQUFhMXdPcXdSWlZjQ2MyT0NZUWsyS1RaOHJKcXN1YU12MU1Dd04tWnJoZzRR?oc=5",
-      "source": "Gerbang Patriot",
-      "tag": "Sekolah / Kuliah Gratis",
+      "title": "Kuliah Gratis - harian.disway.id",
+      "summary": "Kuliah Gratis - harian.disway.id HARIAN DISWAY",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEUS1KaHRZcTZyOTlTTDExQ080UVF0aVZqS1d0NzJ0WWFpZ0RqRGd6a1paTlNPbmJHYXFBUE00aHNpNHFzVjAwX3ZMYnp1aUxjSXM2dXkzakVIcTN4eVHSAV5BVV95cUxQRFEtSmh0WXE2cjk5U0wxMUNPNFFRdGlWaktXdDcydFlhaWdEakRnemtaWk5TT25iR2FxQVBNNGhzaTRxc1YwMF92TGJ6dWlMY0lzNnV5M2pFSHEzeHlR?oc=5",
+      "source": "HARIAN DISWAY",
+      "tag": "Kuliah Gratis",
       "lang": "id",
-      "publishedAt": "2026-12-02T08:25:56.000Z"
+      "publishedAt": "2026-12-02T05:32:00.000Z"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Kuliah Gratis di PTN Mulai 2027, Benarkah Semua Mahasiswa Bebas UKT dan IPI?",
+      "summary": "Kuliah Gratis di PTN Mulai 2027, Benarkah Semua Mahasiswa Bebas UKT dan IPI? Chanel Sulsel",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQzh2QzJBZXFkQmk5eUZZNG5MenJ6UG9XaTEtTkRFOU5NWi00d3llYlU0eEFBOTNRR1liUnR3U2lQWUFxVWFpNUozemtzV0RQNFk3LWZwSmtvWDYtMGhXRzNsY29Jb0dudE1yR1ZVLU5IMk9MM0pJOEtFSmE5X1NaMkdEUWtzQ1cxVnR2ZHpjSkhzUnBneDBDZGNBSmFvYlhTSEN0WGk4NDlpZEl6enNUQlJjcEdLUVVhdXkycTRleUJ0YXFFX1VGQm1jcTZKZ3FHdUVkTWJPLUJMa1k?oc=5",
+      "source": "Chanel Sulsel",
+      "tag": "Kuliah Gratis",
+      "lang": "id",
+      "publishedAt": "2026-12-02T03:38:37.000Z"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Komisi X DPR Minta Kemendiktisaintek Kaji Anggaran dan Sasaran Kuliah Gratis - Suara Merdeka Jakarta",
+      "summary": "Komisi X DPR Minta Kemendiktisaintek Kaji Anggaran dan Sasaran Kuliah Gratis - Suara Merdeka Jakarta Suara Merdeka Jakarta",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMnJva3J3azNlbk1MZlhTQXlvWDR0U2x4SzEzMVVYdUlHWVZObE1RNWpEMHVTcGd1cUlCZ21INlpMOG1BSEcxNjY2NmNSLUQ1YXpMRUR5WmhlanFzZkU2S1JNTmNfdWIyZE1RTnNGYjN2X2F6N0E2eHlTNjNJUmhkcU1aV1VWSF9fYnF3VmY1bXVCeDZaeW4yTGdfZGpTQnhpRDhRbFFzc2lEX3NNdVpzb3pCNkZYUm1URXVwalVlSU13TFpLbFZfb1cxeW_SAdIBQVVfeXFMTVJ3VVZ5S3JoZUJVYUZ0SmQ1azNBdEZ6Vk1EcG9PSjROaW5sNkc5N2kxcGVEamNzSFpyUDJ0cWUzUTYzLUd6OEExczdjQ2xJNUhaTm1PSUxHOFlBckdGOUZxMVU4d05PbmJ5V09Kbnl3UnlHcnc4RGxtRUg0Qnh0bkFqYVFmSThfTDdtTUpwMVRlNW5UbGUteDdaOGhrX25kMEZYR3VRYzhab2RDUTdoZTY1dlo0a0NfMEE1SUJyS0xMbGhqcmpQWG5QSE5yMy1YSUR3?oc=5",
+      "source": "Suara Merdeka Jakarta",
+      "tag": "Kuliah Gratis",
+      "lang": "id",
+      "publishedAt": "2026-12-02T02:52:10.000Z"
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
@@ -234,23 +164,33 @@
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Launching PMB 2027/2028, Rektor UMGO Buka Peluang Kuliah Gratis bagi Siswa Berprestasi",
-      "summary": "Launching PMB 2027/2028, Rektor UMGO Buka Peluang Kuliah Gratis bagi Siswa Berprestasi MataKita",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbkIzYTJ5UjlIQkhEeS03TGwzeVVVajd2VEdWcUhaMTN0VFBVY09WVHl6TEppRE5TRHBfamluUndVU2ljQ2hSdW5DXzJUaTNsZlpBeW5oSG43TFRnNUsyd1o2NEpSa3NWT0pkMzlaYzVYQVpBWlI5WnRxZDNBaUN1YklCemwzUHZGZmVnRW5TWldUM29menMxUUIzMWVoa1U5c1RaaGtIamFZVUo3NG9leXlEeHc1dThG?oc=5",
-      "source": "MataKita",
-      "tag": "Sekolah / Kuliah Gratis",
-      "lang": "id",
-      "publishedAt": "2026-12-01T21:02:07.000Z"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
       "title": "Beasiswa Berau Cerdas Belum Cukupi Seluruh Kebutuhan, Pemkab Berau Sambut Wacana Kuliah Gratis",
       "summary": "Beasiswa Berau Cerdas Belum Cukupi Seluruh Kebutuhan, Pemkab Berau Sambut Wacana Kuliah Gratis PusaranMedia.com",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFJhRV9MaFA4RDNYb0hac3RPSGFTUTN0b0VHa0xsaEpfU3QyLVhCYmtXeU13SGI3Qk8wa051NUtZVlpNdVlyY3VSVnZUYlhobXBNamZtM3dzci1aT0dld2VyRmtNUHh0dkhiYjhvdDlKcElWS3g1bXA5c2NjbGJoYk1tVG0xREl5eTdCdFAyejExZzByS1o2a0pOcTFKQU5VdnlwLVdlaEo0TEhvZXp5YUpDMzNKRXlDQjh1NXNsc3lib2djWGVuVg?oc=5",
       "source": "PusaranMedia.com",
-      "tag": "Sekolah / Kuliah Gratis",
+      "tag": "Kuliah Gratis",
       "lang": "id",
       "publishedAt": "2026-12-01T19:40:00.000Z"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Kemdiktisaintek Siapkan Tiga Skema Pembiayaan Kuliah Gratis Mulai 2027",
+      "summary": "Kemdiktisaintek Siapkan Tiga Skema Pembiayaan Kuliah Gratis Mulai 2027 gadget.qoo10.co.id",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeXAwVklhcmxJYmZ5Vk80RDNhTkV3VWV6ZDlENDE3b0tldEhyaENpQTRCaUNCUUw4Q0k0Z3dzSi1RWTBlOUthNkRTOUlTRksyZnhfRnhfeVlFYjh4cUd4dG9ieHpvcnVnMm5lTkZDWlJnbVNsNTlvd09CRkQwSmVFM0t3VnlsUTd3X0FySVhZUVNjMXNaandVU0hR?oc=5",
+      "source": "gadget.qoo10.co.id",
+      "tag": "Kuliah Gratis",
+      "lang": "id",
+      "publishedAt": "2026-12-01T14:53:45.000Z"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Jika Kuliah Gratis Diperluas, Kampus Swasta Perlu Punya Tempat",
+      "summary": "Jika Kuliah Gratis Diperluas, Kampus Swasta Perlu Punya Tempat Radar Solo",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWHRhQXpWQ1RSYkM1TWRrVDF5YzJtc0JqOXZUR1hSMFlNY0RCaF9ZalJ5Y0RJektQQVViSDlOaHpsckZRZVVseWFzemxMREtITEo2cm05dGIzMWs2VEZtRFBMUE5UTWhYQnZjTFNHdGxfeGl0NE9lM1EzQU52eW1IRU5iRnVwUmxIMk9aajBMYjVVSUthRlVtVDlucDVTOHRYQXpQVF9aSF9tckUySTM0SlJB0gGyAUFVX3lxTFBYdGFBelZDVFJiQzVNZGtUMXljMm1zQmo5dlRHWFIwWU1jREJoX1lqUnljREl6S1BBVWJIOU5oemxyRlFlVWx5YXN6bExES0hMSjZybTl0YjMxazZURm1EUExQTlRNaFhCdmNMU0d0bF94aXQ0T2UzUTNBTnZ5bUhFTmJGdXBSbEgyT1pqMExiNVVJS2FGVW1UOW5wNVM4dFhBelBUX1pIX21yRTJJMzRKUkE?oc=5",
+      "source": "Radar Solo",
+      "tag": "Kuliah Gratis",
+      "lang": "id",
+      "publishedAt": "2026-12-01T13:12:00.000Z"
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
@@ -258,39 +198,19 @@
       "summary": "Kebijakan Kuliah Gratis Presiden Belum Merata, Mochamad Riyanto : Butuh Diperluas Untuk Kampus Negeri Maupun Swasta Kebumen Ekspres",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLUZvVG5xczZ3WmRJNmVxWGUxT2FKWWk1RmhSTFdGUlFXQkNfd2RpTkJVaFRVWnc3WFBFZWdEOXE1azMwa1VoR1VjZ3gxRHJmTl9zOTg0WTVHb3E3MUd3YUVfRTZSU0Q4T0FJUUhPWnJxVTQ4Sk02Qm51WTBXVDQ0a2VoRm5MYVg5eFE?oc=5",
       "source": "Kebumen Ekspres",
-      "tag": "Sekolah / Kuliah Gratis",
+      "tag": "Kuliah Gratis",
       "lang": "id",
       "publishedAt": "2026-12-01T12:43:00.000Z"
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Program Sekolah Gratis Bangkitkan Semangat Su’adah, Ingin Anaknya Kuliah hingga Universitas",
-      "summary": "Program Sekolah Gratis Bangkitkan Semangat Su’adah, Ingin Anaknya Kuliah hingga Universitas Banten Ekspres",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUFRDQkJoSlVGd2UwQ0d2ZUhDXzh6RnI4RDhPWkpYTy1raUg1R1RpbDdBclVvcTl2a0REQWM0YUsxWXNrWEJYRU04S2w5NjVYY3dlZ1U1ZnNLU0dDZjMwX3dBdE9hMmVfUzl4ZzRscXJtLVlpYWJkdWZwMnpkb0ZXLW5McWtFUUFrWXN6QVVLMzdyUjQwZjRNUlNTYWpycUw1YXU4SUZtT0dFS0ZlNnc2RERCeUVIRDhjdVhvaF80U3RYb3hyeWJSNEkwU1M3Zw?oc=5",
-      "source": "Banten Ekspres",
-      "tag": "Sekolah / Kuliah Gratis",
+      "title": "Kuliah Gratis Ditargetkan Berlaku 2027, Kemdiktisaintek Siapkan 3 Skema Pembiayaan",
+      "summary": "Kuliah Gratis Ditargetkan Berlaku 2027, Kemdiktisaintek Siapkan 3 Skema Pembiayaan SINDOnews Edukasi",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQS01eDBDLXJIaFJzN2lfTzV1RTZ1ZjQ4dlM2ZV9zMkRfNWszdXFBV1VYcEVOQll6VkliV0szUzZlVVU0Y0VkVEZ5anRwSmowMDd0NDNORXE1UXFldEtrNzRpUWlEREVkOV9VdnFaeFctNDF0NFhjaGJpZ3ZHeGFWd2VQQ3dMal9Bcl9neFdDSDRqbXN4NzVMenJiQVBrY0dkdUlLdk1YQUptYk5tWWVuamNPcXZ2N0JwLXVqQ2sxaFl4TDBBeEUyY1Y5dmd2Qi1JNExvaVBB0gHbAUFVX3lxTE9OYXh5MFpVbWtNT09YS3dvekE5dkk4MWtfNHpBVXZ2RnJ0eTZjQm5KNHdPbDUxV0pzNEJEZF9YNElJYV9jQ285UmVwc2tMWWdYT3hieERYMmZtSEQxcGJXWHpHcjRqbFItN3I1WmRUeFFmOF9SaGtka2ltWjNLQi15NzEtd3IxM3BpcU9rRjI1WlpPSGhUelp2dmVXblFTQzNQd2ZPajhQMkdpbjBrYjFfXzB0NkhmR0JYVko1cU9Xa1lXbHNzNlRncjZ6d3ZwY2t6emtWeWxYbEp5cw?oc=5",
+      "source": "SINDOnews Edukasi",
+      "tag": "Kuliah Gratis",
       "lang": "id",
-      "publishedAt": "2026-12-01T12:09:14.000Z"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Siap-siap! Solo Bakal Punya Bus Sekolah Gratis, Mulai 2 Januari 2027",
-      "summary": "Siap-siap! Solo Bakal Punya Bus Sekolah Gratis, Mulai 2 Januari 2027 Espos Indonesia",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQkx2Z3Ffc0ptZENjd2VMbzI1OU1MQWdCckhsbWFvQVh0bUlobHNuaFBmd24xSzhjNGpHTFJkNXdBOGdLTzFQS1RvVzVGbFJqVzMzbFowSnk1QWdDTnBpQ3FBZzh2c0kyVWlhWlgxVGxibmRnamYwNkxzdERqZXBxMWxraklhUkNjZ2poaFlhX1BFUTM3ZU03U0RsZmtBZzRz0gGmAUFVX3lxTE4wbTQxSzFZWVNjcEd1ZmI2MHhLUzRWS0JnY2d3QmZDOTY4NnBIZ0hwd1dGaFF3VWlRZGFDNzhQSXNRRWdiS3NONWl3VmFfelhNbGNUczJBNnpZM2hnUGtjMnlNWGN0aXZXcXpoQzBva1dZM2diQ2RKeXdiTC1rOW5VSzJwNnlWQlU2NFF2TDhSRGRaNUlHUF92Ykl3bTRHYVNqbFR4RWc?oc=5",
-      "source": "Espos Indonesia",
-      "tag": "Sekolah / Kuliah Gratis",
-      "lang": "id",
-      "publishedAt": "2026-12-01T10:08:00.000Z"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Beasiswa KAIST 2027 Dibuka, Kuliah Gratis dan Tunjangan Rp159 Juta",
-      "summary": "Beasiswa KAIST 2027 Dibuka, Kuliah Gratis dan Tunjangan Rp159 Juta Chanelmuslim.com",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRy15amRwOHFCUHc0NW5yOWVGZzBYN3ZWekQyTkJjSV9odUtWOVBXcjBoRUtacEs4SE9acUNSX3hxNElZRXk0Z1NrNFI3RDZld1A3SkpfRzc1YW5pOWRVdGRPa2J4aW9CZ0hhcDRMVExiUXU4QmcwdTZVazN2aGUyQ2N5N3ZzM0k4OVBLOWk5WjZwZWpraHhJZkxwYkNkWG5iR2RF?oc=5",
-      "source": "Chanelmuslim.com",
-      "tag": "Sekolah / Kuliah Gratis",
-      "lang": "id",
-      "publishedAt": "2026-12-01T09:15:12.000Z"
+      "publishedAt": "2026-12-01T12:00:40.000Z"
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
@@ -298,39 +218,19 @@
       "summary": "Pemerintah Siapkan Tiga Skema Kuliah Gratis Mulai 2027 www.suaralandak.co.id",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1RaeVVBQmRNN1Y4d1FmZHJiRzlaTXgzck5LX2djQUI1WUQ0bFJjTzgtNFRFTkppMHJtY24zRVFiY1JwYXNUaWQzUk1xSmVjZUhCMnRoMUxDazdfMnNmODV2VDhxYUk3R3FVSlVRaW1ZRHlTVmJpbWVnZ011NDRNXzZBXzFNclF5LUtQSg?oc=5",
       "source": "www.suaralandak.co.id",
-      "tag": "Sekolah / Kuliah Gratis",
+      "tag": "Kuliah Gratis",
       "lang": "id",
       "publishedAt": "2026-12-01T05:33:43.000Z"
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Banten Cerdas, Program Sekolah Gratis Ubah Mimpi Anak Kurang Mampu",
-      "summary": "Banten Cerdas, Program Sekolah Gratis Ubah Mimpi Anak Kurang Mampu Harianexpose.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQks3bTYzRG5JRXV1YTdNNnpRYXJELXVra1REdlc2dUpsN2Roc2VhX3pWWTRGVjR4RTZCaWYwREh1djZvWDlMWUZzbGU5OUowTHZhcVVocGl1eUxVbVByZjZjOEpmWWlZY05EbUdaWmsxMGc5UWUtLW9tMEt4b1ZPMGs0VmY5ei03RFVYZHVBNnlJdEVOYTNyWGplRk9GS0FRUkphakNfOHBUTVdBWE5iT2lJRVQzU2R1RnBoaXNsQWNNUQ?oc=5",
-      "source": "Harianexpose.com",
-      "tag": "Sekolah / Kuliah Gratis",
+      "title": "Stella Christie Paparkan Tiga Skema Kuliah Gratis PTN 2027",
+      "summary": "Stella Christie Paparkan Tiga Skema Kuliah Gratis PTN 2027 https://www.suaralandak.co.id/",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MVWltekg3aEJxNjJmV2xtNDJlckZQNDYwVEF1bFNqUlB3dkhJaTAyMmZWRXVabllqaTJYRFhGMjRtN2ZhR0pHWTk4elhRblcyUnlvNldlNkk3SE9tNUQxUmgtLVkxUm5nUkE?oc=5",
+      "source": "https://www.suaralandak.co.id/",
+      "tag": "Kuliah Gratis",
       "lang": "id",
-      "publishedAt": "2026-12-01T03:41:06.000Z"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Kunker Perdana di Gerokgak, Bupati Buleleng Serahkan 5.600 Seragam Sekolah Gratis, Tinjau Revitalisasi Sekolah, dan Janjikan Gong Baru untuk Sanggar Seni | Bagian Protokol dan Komunikasi Pimpinan",
-      "summary": "Kunker Perdana di Gerokgak, Bupati Buleleng Serahkan 5.600 Seragam Sekolah Gratis, Tinjau Revitalisasi Sekolah, dan Janjikan Gong Baru untuk Sanggar Seni | Bagian Protokol dan Komunikasi Pimpinan Pemkab Buleleng",
-      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQa05ySk13YjQ0X0V6MTNRTHlveXNCbVI5ZE03UkNYQVFvMU9FU095emx1X0NDTlZXYUhBdjZ0ckVvX2FKVWlwUnVGVzR5N28zWFFfNzl0bm5qUEdTZHg2TnBHQmlhY1VkdWxxbmNHRVN0aWs1bk04VVdnSDVOWEhic3kyUkNuTEZwbEJ6cFBwVFBtYTE1ZEk1eGVhcU54Ri14SVVHeF9Hb0kzbEF5VVpQbFhMWmNyb21ZdG41VU5HSDhQQS10T2ZRZTJ2bTZyMWM3MVZmZkp3OWV5bjk0b3NxOG9iTDNvdFRzdEpDSkRjVV9MeFNCVHNxOHZfVDdNbnN2dUJqN2doQmZjQ2hiVEhrTHB3Mm1pQkJGb25yRG9yaE1yWmZycS1WS1dINmRYRzgwd1NzcmVHcElFZw?oc=5",
-      "source": "Pemkab Buleleng",
-      "tag": "Sekolah / Kuliah Gratis",
-      "lang": "id",
-      "publishedAt": "2026-12-01T03:19:39.000Z"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Pemkot Solo Siapkan Rp 1 Miliar untuk Bus Sekolah Gratis, Manfaatkan Armada Eks BST",
-      "summary": "Pemkot Solo Siapkan Rp 1 Miliar untuk Bus Sekolah Gratis, Manfaatkan Armada Eks BST Kompas.com",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSmVjY2FST0JBWTQ3d1psTmRVbkg5X0RaY2J2UWwzOUFpX0JsM2ZnTTRTNWVOTjlZb0k3Sm16ZDcwYlpwZ0gwN2hnbXdVaTctM09TMy0zb01mTVJSVDIzOHlkQmdKdVZOQWNGWkZUTlpZYmRYMnpuaEt0M3gyLWdtbmZoREVHUEJ1NnVRWFNRWUlQZ1lqTjM3ZFl4a1hlRk1SV3d1eE9ielpTY2xnV3d3Q2ttMG15U0NkcDg0VmhVcHB4UjJzRGw4?oc=5",
-      "source": "Kompas.com",
-      "tag": "Sekolah / Kuliah Gratis",
-      "lang": "id",
-      "publishedAt": "2026-12-01T03:15:00.000Z"
+      "publishedAt": "2026-12-01T05:01:37.000Z"
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
@@ -344,23 +244,23 @@
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Sekolah Gratis Kota Depok Jadi Penyelamat Orang Tua, Mengapa Program Ini Diharapkan Berlanjut?",
-      "summary": "Sekolah Gratis Kota Depok Jadi Penyelamat Orang Tua, Mengapa Program Ini Diharapkan Berlanjut? Siaran Depok",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ3pKOVpmOFdJcVZfcVc5Y3JQenJPZjliQktmcnRkWTFNeXh5b3ZJa1ZZdlA3WDRSRndZX29tZjBQOFVVbXlueEd6cVVlRm9IZG1MSjVIRE1xLWYyclhSdHpRVWxhRjA1czZ0X1hCNk03eXU3cllFbFNQcnVINUp5U1k5NzlYMkNhNXd6clhkckFPSVJ5Uk8wRmlnRmo4ZGpQZGhvNnJGY1lxbnVsVi1wRFh4b3BfVkhWblozSEJ6b3d4dE5nTTdEaGRIRG5tdXYxM1A4bjZn?oc=5",
-      "source": "Siaran Depok",
-      "tag": "Sekolah / Kuliah Gratis",
-      "lang": "id",
-      "publishedAt": "2026-12-01T02:35:00.000Z"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
       "title": "Mahasiswa Univsm Meningkat Berkat Kuliah Gratis, YSBP Perkuat Fasilitas Kampus",
       "summary": "Mahasiswa Univsm Meningkat Berkat Kuliah Gratis, YSBP Perkuat Fasilitas Kampus Habar Balangan",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZnB3MmRxc1BVYklNX2lzOENFWTJGTkJnbWJRcHc2VGlHUzROeUZaOVBHcWYyVUVac096Z3pXb3Ytb08yTHlGSHAta3k4dkhIRmFVWkFoNVphSGNoTmsxRnZLcWc4RGRxX2ZEMXJlak1DbWF1NjlCM2lzcG5WOU5rLWkxQUIwVFFDY0R1WTBqVEMxTUhRd1ZON3VTdHNnZTgyNGR3UnlONWI1VFZwOXJTYTdDYUxMNHkyQ240?oc=5",
       "source": "Habar Balangan",
-      "tag": "Sekolah / Kuliah Gratis",
+      "tag": "Kuliah Gratis",
       "lang": "id",
       "publishedAt": "2026-12-01T02:06:12.000Z"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Furtasan Soroti Skema Kuliah Gratis, Transparansi Jalur Mandiri PTN Jadi Perhatian",
+      "summary": "Furtasan Soroti Skema Kuliah Gratis, Transparansi Jalur Mandiri PTN Jadi Perhatian Sekitar Bandung",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HcW54UllBVEl4R0dReTA0RmZQems2VUFWUWE4WnVfQkxwa1gtQWNCNE9uQ2E5WkdMVmtzZ3RMdEJGTGZOOXRaRlZkRzdSUmQ3NkdNNGg4eXlGVmhYNWtKSXlyR1hEbDc5WVJUMmN6TFY5b1lRbHc?oc=5",
+      "source": "Sekitar Bandung",
+      "tag": "Kuliah Gratis",
+      "lang": "id",
+      "publishedAt": "2026-12-01T02:06:10.000Z"
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
@@ -374,21 +274,11 @@
     },
     {
       "id": "aHR0cHM6Ly9uZXdz",
-      "title": "Stella Christie Paparkan Empat Tantangan Kuliah Gratis di PTN",
-      "summary": "Stella Christie Paparkan Empat Tantangan Kuliah Gratis di PTN INFOTODAY.ID",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIOURqdFczTTU1d2hTRlZZcFk3YlNlYVl5STBKdEtjMkRFRV9LeWd4NTdNV3lCX1Y2UElqU1dYMU1ycndqY0NKSFlCRGluaVlzbVBIZ1M4eXM3dG5FdXNlUmZScHhKV29INUNnVkRCdw?oc=5",
-      "source": "INFOTODAY.ID",
-      "tag": "Sekolah / Kuliah Gratis",
-      "lang": "id",
-      "publishedAt": "2026-11-30T20:50:00.000Z"
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
       "title": "Pemerintah Targetkan Kuliah Gratis PTN Mulai 2027",
       "summary": "Pemerintah Targetkan Kuliah Gratis PTN Mulai 2027 INFOTODAY.ID",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIdHhHMXQxSHBFVHNMMHdpd2ExUDc0WXJXYVg1Zk11YlNrZmxTNzdnaU1zcjVvNzJPQWRYMjVBTVZ4eTRsNjkwbEREMHpqRnZhSkdzd2ZmVzdBYkU?oc=5",
       "source": "INFOTODAY.ID",
-      "tag": "Sekolah / Kuliah Gratis",
+      "tag": "Kuliah Gratis",
       "lang": "id",
       "publishedAt": "2026-11-30T20:45:00.000Z"
     },
@@ -398,9 +288,119 @@
       "summary": "Kemendikti Saintek Siapkan Tiga Skema Kuliah Gratis di PTN INFOTODAY.ID",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRUVV2Yk96ejdPZTh0dTBydXY0RHVETWgyN2RQRGdIb2RILWpkanFOcG93Z0RJTU12eVd3SGRfQVNsXzNIRU9ZLUJ5aENXZ01xSFpZZGl0YmI3ajVlMkt5eDlubTN4d1ZlODRn?oc=5",
       "source": "INFOTODAY.ID",
-      "tag": "Sekolah / Kuliah Gratis",
+      "tag": "Kuliah Gratis",
       "lang": "id",
       "publishedAt": "2026-11-30T20:38:00.000Z"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Dothan High Offers Free Help With College Aid Forms",
+      "summary": "Dothan High Offers Free Help With College Aid Forms Wiregrass Daily News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUzhhWVV3alFWU21ISXo3UjlXOGdSNXF3ZE5hZmpyc0xLczlyZGw5ckdTUzJfOFo0cFNRVzNtZWh0XzFvcExTR2NyNXlXOUlFZm5RSnR0bFV2cVNDZk5tbHVuVUFhR3FEM1BueE9LT0h6a3hnNTN4MVZ3NVZLRnBvcGdnN0tXci1UdjNSVHgxQ0phdXFKOGY3cWlmTjRubzNrVXdYNXRiNm5uUDV2?oc=5",
+      "source": "Wiregrass Daily News",
+      "tag": "Free Application",
+      "lang": "en",
+      "publishedAt": "2026-11-30T20:26:47.000Z"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Kemendiktisaintek Kaji Kebijakan Kuliah Gratis di PTN",
+      "summary": "Kemendiktisaintek Kaji Kebijakan Kuliah Gratis di PTN INFOTODAY.ID",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zMGJibnloVV9Eejd6bEF0Z01JdURoc1ZqWDROZWIwWlZpZW9uZ29qYUt0T1dqekNMSlBLS1pmUUs3Q0p1RkNwVGN3dkNIV0ZseWZHT2Z2ckVNbjZ5NlBXMGE3dGdNRFpsTHh2NlhR?oc=5",
+      "source": "INFOTODAY.ID",
+      "tag": "Kuliah Gratis",
+      "lang": "id",
+      "publishedAt": "2026-11-30T18:53:00.000Z"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Operation Education: Filing the 2027-28 FAFSA as soon as possible could get you more money",
+      "summary": "Operation Education: Filing the 2027-28 FAFSA as soon as possible could get you more money WSBT",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNM2ZCdWFlZHFYTUh0emlFb1BqTUFlOGM4d2I2bjJHOEJya256N0RXenZzM1dIYl9vMGUwR0M1MkJUVnBfREp3ekprLVlaT1VnS250SjlFY1ZKbVRONjMyYTBva1psRldneUVINkE4TC12WV9mZ3QtWGRQUm9Ta3VueWRpRHpKNXVrb2xHTWJQSnMybENoam5yRDI0WWMtVHc4YVhTUWt4MUR6OGdOcnFLdHJzYUdaUVEyaWlrRFdZTFZmaUNzdklFdmN1YTk1NkNlMVZHMDZIaDZnbHJKaE9nckxZT3FFTl9sWmRwaV9NT0k4a3RuWXBSWUtqN1M3N0lHRmxGU0RhdFNWdDAteGFFVUJzNDlOVURoVTZTUjRGOXUtSHlJNmxrQnVVQU51YXgtMHBENWxsWFJGZUFUWDFiNkJvOHJONlZsTnI1OA?oc=5",
+      "source": "WSBT",
+      "tag": "Free Application",
+      "lang": "en",
+      "publishedAt": "2026-11-30T16:02:30.000Z"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Beasiswa Santri Penggerak Jateng Dibuka Lagi 2027, Santri dan Mahasiswa Punya Kesempatan Kuliah Gratis",
+      "summary": "Beasiswa Santri Penggerak Jateng Dibuka Lagi 2027, Santri dan Mahasiswa Punya Kesempatan Kuliah Gratis rmol jateng",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWVF1RmZHQXRDT1Z4NnpYcGo4Z25CNzhZMWpaWWFOSkhZclVjSE1yVDJzVDFLclV1QklqVkZPb2NsQjdyU0JCYXhXeUJSdFIyUGUwV2lkVE4xVXhxMlhMQzczTkMzTndrWW9HWk5JR1ZTbU01aHdnMkpxaVZEc1dPa1ppSFR4cVY1eDNkbXpFOWFteGdiVnpVdG0wQm9nX3BrRUNnQlVXWEVvRkp5ZlpoY2poME00ejh0RndIQW1HUzRoT0twMVEzTmZrTQ?oc=5",
+      "source": "rmol jateng",
+      "tag": "Kuliah Gratis",
+      "lang": "id",
+      "publishedAt": "2026-11-30T12:52:08.000Z"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "DPR Desak Kemdiktisaintek Benahi Data Desil Sebelum Terapkan Kuliah Gratis 2027",
+      "summary": "DPR Desak Kemdiktisaintek Benahi Data Desil Sebelum Terapkan Kuliah Gratis 2027 Infobanknews",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQUZrRGVCWmo2dXNfMHZzT2VTcE8tRlhBWkhqVF9oRWkxMlBJcC1iTzloMDg5bkRFRktzLURMcmFIc2dPbkViYW1uakVpRHJYelk3dC1nVFEtQ2ZIVW4xNXptTElKdEk2S1pQQlhRTEdxTmZPbDlRU29yMTZsTllqLW9DTXhLQXVuc2Rqc09GRXktVmk0UVJrbWdkbXFnMVpsUGROTmRhRQ?oc=5",
+      "source": "Infobanknews",
+      "tag": "Kuliah Gratis",
+      "lang": "id",
+      "publishedAt": "2026-11-30T09:33:35.000Z"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "How to Get Scholarships for College: Your 2027 Guide",
+      "summary": "How to Get Scholarships for College: Your 2027 Guide Coursera",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lZUFYaDIwVlJfcVhLX3JSRExfM19NbzNWbHZVR1ZtdWhfU3QwN0padmJYMkhiZGFaQnNOczd1akp2bnJJaFRsWS1pUzJRTjlUaGF0WEZtZkhENE1sNlY3XzNVSmdDXzkzWjV5NFFfNV9LTnoxQnA5Yw?oc=5",
+      "source": "Coursera",
+      "tag": "Free Application",
+      "lang": "en",
+      "publishedAt": "2026-11-30T08:00:00.000Z"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "When Is FAFSA Due? Important 2026–2027 Deadlines",
+      "summary": "When Is FAFSA Due? Important 2026–2027 Deadlines Coursera",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9la29aQllqT3N1M3pUYjg3dW5nWmpjZFJUSGI4b2llaGRoS1BaLWdaRC1QX1lHNTZUSmRHTFM0TjUtREJnZUloWGUwQ1V0cGtmMWl3bmtiWFNGaVNrRVJ1Tw?oc=5",
+      "source": "Coursera",
+      "tag": "Free Application",
+      "lang": "en",
+      "publishedAt": "2026-11-30T08:00:00.000Z"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Manitoba Launches Tuition-Free Indigenous Teacher Degree",
+      "summary": "Manitoba Launches Tuition-Free Indigenous Teacher Degree Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWEl4V0RHZ1hWbE1fcS1pUjNQdnhodDF0S1BTbExESjBZd2FWX09OeVRYTEpwcU5JbktBSXV6a3RmOFN5MTJ2M1RnbElEVU9BUUlkdDhPZ0lLbTFTaXdsZ1ZMZnhWUUtXdUExLWZaLW5YU0lLTHNqRTM4TDYwRHAtQlVRTzFJcTRwVkFvckNXTG9lcUlHa3lmbGI0a2J0VjQ?oc=5",
+      "source": "Wisevoter",
+      "tag": "Tuition-Free",
+      "lang": "en",
+      "publishedAt": "2026-11-30T07:44:44.000Z"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Free tuition, ₹26 lakh bill: The real cost of studying in Germany for Indians",
+      "summary": "Free tuition, ₹26 lakh bill: The real cost of studying in Germany for Indians Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTXAySjVLY0gzQTZLV3dGaUlXYnR4UFRuVDZENHZzN01kY3lwdlUzdXlYcnJ1OFJDWjBueERqdExyWEZXdDBoTFpYOHhsU2hqUGlxTEk3SWtQZ0VLell0M09qT3FMXzBPdExCdGEyeUtyN3FuNFoxdW1IQi00a3NFcVFzUXlJRTBia1Bib2hRNmJuN2p0bTA4ckYzeXo3aFdDRE5tN2FaMUN5UVFsNFI2WnAwdWVreHotMDVGVVFsdFR2N3NJNC1wd0FYWFRONXM5MFJr0gHYAUFVX3lxTE5Qb2dyemZmQ1hRUHVfYk9nVXloMlhRSzhmaC11M1JDekFyeXpwS2VBUFVrV0huQVR4eDE1anhIdFZXVm5vbkpHLWRsYlptYmhjVVlFZk95VHVSZnJwZlQtdGtqRk5COGN3Q1BibnNwaDFRNzFCazlyOWhUTklkYkJSdVM3Unh3WS05TzNCbGdhVDZzaTI1R1o4STZxSmkyZDktT2xLSVZCOTZOelBrVWVWb2VXLVpURURNMUxUZzlWNEpaVEZTM0VvUnhsWW44VVVpNFktSlJ6Qg?oc=5",
+      "source": "Business Standard",
+      "tag": "Tuition-Free",
+      "lang": "en",
+      "publishedAt": "2026-11-30T05:46:00.000Z"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Kuliah Gratis Bukan Sekedar Soal Biaya",
+      "summary": "Kuliah Gratis Bukan Sekedar Soal Biaya zonasatunews.com",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44UEhjNENKOHdKZzRhZGNTOF9kZ3pULXJWNDNBRWJzMk5NaWVVeHNZQkQ0RUh4UmdKVVdKUi1qODl4X1BaRVVWVXlqRlhwRTc1SE9UYm1xVlQ5NWdHdDctQXoyY3pVUWtsWkhGNlIwMlM4eDh4cXVB?oc=5",
+      "source": "zonasatunews.com",
+      "tag": "Kuliah Gratis",
+      "lang": "id",
+      "publishedAt": "2026-11-30T05:19:46.000Z"
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Skema Kuliah Gratis Dinilai Belum Jelas, Furtasan Soroti Mahasiswa Desil 5-10 Masih Bayar - Kenali.co.id",
+      "summary": "Skema Kuliah Gratis Dinilai Belum Jelas, Furtasan Soroti Mahasiswa Desil 5-10 Masih Bayar - Kenali.co.id Kenali.co.id",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRnprMEQ5TkkxRHhlVkhfZkp5clhlWTFJZVlBSFFxWnMyZU9UNVFmY2kwZU51U1h1WEZMSlF1cnE2WWNPQ3RHNk5DS3RneGpoVlkwel9wb1J6V21uLUgyaWhjcVJMYnJKdXE0dmxuM2VVdlZGV1hhWkwwQkRNT2lsTEpxMVpQTXdRRjNuaHZsa3BILVB5b3VVaUxTYjk0aG1LbGx0RDY2V1VWUU5POTJDRWt0X0p5dU82Uko1Vi1CMkJHUnBTWlpLSHJsLWJiVUJ6bzF4RGdRUFNHTExMT0s40gHkAUFVX3lxTE1RNmdMQmpLeGl2djBsaTVxTGVhQlhZdEpvVmdJZzRQNWo4ckd5RUR2SV9kdEhuS2xGU29PRko0NHpKS2pDS25tQ3hLM25aYW5YVktsV3BTX0xqX3hMZGoyWVZpbi1qTXN3RFZiWkc4R2NsYjhRX2dpcHBZTUd1SVV4M09PaW1JelY4Qk9FSVFpV01uNHRqbDZYOU42Y09YdlUxbHZITXd5b2c4WFVBTXBHbUhFQmJXeGJfVEFvSmI1dzh5SWZuSEdmZUtXZjFBSFphYlFEX29FcVlyeldscDdHZXBwMA?oc=5",
+      "source": "Kenali.co.id",
+      "tag": "Kuliah Gratis",
+      "lang": "id",
+      "publishedAt": "2026-11-30T03:05:00.000Z"
     }
   ]
 }

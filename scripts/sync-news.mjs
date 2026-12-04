@@ -5,19 +5,21 @@ const FEEDS = [
   {
     lang: 'en',
     tag: 'Tuition-Free',
-    url: 'https://news.google.com/rss/search?q=%22tuition-free%22+OR+%22free+tuition%22+university+OR+college+when:30d&hl=en-US&gl=US&ceid=US:en'
+    url: 'https://news.google.com/rss/search?q=%22tuition-free%22+OR+%22free+tuition%22+(university+OR+college+OR+master+OR+graduate)+-%22high+school%22+-%22elementary%22+when:30d&hl=en-US&gl=US&ceid=US:en'
   },
   {
     lang: 'en',
     tag: 'Free Application',
-    url: 'https://news.google.com/rss/search?q=%22free+application%22+OR+%22application+fee+waiver%22+university+OR+master+when:30d&hl=en-US&gl=US&ceid=US:en'
+    url: 'https://news.google.com/rss/search?q=%22free+application%22+OR+%22application+fee+waiver%22+(university+OR+master+OR+graduate+OR+college)+when:30d&hl=en-US&gl=US&ceid=US:en'
   },
   {
     lang: 'id',
-    tag: 'Sekolah / Kuliah Gratis',
-    url: 'https://news.google.com/rss/search?q=%22kuliah+gratis%22+OR+%22sekolah+gratis%22+OR+%22bebas+biaya+pendaftaran%22+when:30d&hl=id&gl=ID&ceid=ID:id'
+    tag: 'Kuliah Gratis',
+    url: 'https://news.google.com/rss/search?q=(%22kuliah+gratis%22+OR+%22bebas+ukt%22+OR+%22bebas+biaya+pendaftaran%22)+(universitas+OR+kampus+OR+mahasiswa+OR+S1+OR+S2+OR+S3+OR+magister)+-SD+-SMP+-SMA+-SMK+when:30d&hl=id&gl=ID&ceid=ID:id'
   }
 ];
+
+const EXCLUDE_RE = /\b(paud|tk|sd|smp|sma|smk|madrasah|pesantren|k-12|elementary|middle school|high school|preschool|kindergarten)\b/i;
 
 function decodeXml(str) {
   return str
@@ -48,6 +50,7 @@ function parseItems(xml, feed) {
     if (!rawTitle || !link) continue;
     const title = rawTitle.replace(/\s*-\s*[^-]+$/, '').trim() || rawTitle;
     const summary = stripHtml(rawDesc) || title;
+    if (EXCLUDE_RE.test(`${title} ${summary}`)) continue;
     const ts = Date.parse(pubDate) || Date.now();
     items.push({
       id: Buffer.from(link).toString('base64url').slice(0, 16),
@@ -93,7 +96,7 @@ async function main() {
     outPath,
     JSON.stringify({ updatedAt: new Date().toISOString(), count: deduped.length, items: deduped }, null, 2)
   );
-  console.log(`Saved ${deduped.length} news items to public/data/news.json`);
+  console.log(`Saved ${deduped.length} university news items to public/data/news.json`);
 }
 
 main();
